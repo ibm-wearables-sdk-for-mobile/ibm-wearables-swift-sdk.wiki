@@ -20,9 +20,12 @@ Scope
 |Features
 |Details
 |-
-|rowspan="4"|Bread & Butter
-|Pie
-|Buns
+|rowspan="4"
+|Device Connectivity SDK
+|-
+|Ready-made connectors to the following devices:
+|Extensibility
+|Data dictionary
 |-
 |Cheese
 |Ice cream
