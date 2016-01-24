@@ -19,13 +19,15 @@ Scope
 !colspan="6"|Shopping List
 |-
 |rowspan="2"|Device Connectivity
-|Pie
-|Buns
-|Danish
+|Device Connectivity SDK
+|Ready-made connectors to the following devices:
+|Extensibility
+|Data dictionary
 |colspan="2"|Croissant
 |-
 |Cheese
 |colspan="2"|Ice cream
 |Butter
 |Yogurt
+|blah
 |}
