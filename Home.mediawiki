@@ -49,7 +49,8 @@ Scope
 |rowspan="5"|Bread & Butter
 |rowspan="2"|Pie
 |Buns
-|Buns2
+|-
+|-buns2
 |-
 |Cheese
 |Ice cream
