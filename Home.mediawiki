@@ -47,18 +47,10 @@ Scope
 !colspan="6"|Shopping List
 |-
 |rowspan="4"|1
-|rowspan="4"|2
+|rowspan="2"|2
 |3
 |-
 |4
 |-
-|5
-|-
-|6
-|-
-|7s
-|-
-|8
-|9
 
 |}
