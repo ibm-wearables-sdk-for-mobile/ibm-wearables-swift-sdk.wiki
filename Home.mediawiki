@@ -21,11 +21,7 @@ Scope
 |rowspan="4"|Bread & Butter
 |Pie
 |Buns
-|Danish
-|Croissant
 |-
 |Cheese
 |Ice cream
-|Butter
-|Yogurt
 |}
