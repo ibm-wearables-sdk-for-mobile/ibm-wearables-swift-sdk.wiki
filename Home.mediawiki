@@ -7,8 +7,6 @@ This SDK facilitates the development of iOS apps that utilize Wearable or Nearab
 
  It handles these key aspects of utilizing these devices:
 
-  
-
   1. Connecting to the Wearable/Nearable Devices.
   2. Retrieving data from a specific sensor.
   3. Making the data available in a standard way regardless of the sensor's make.
@@ -16,3 +14,18 @@ This SDK facilitates the development of iOS apps that utilize Wearable or Nearab
 
 Scope
 =====
+
+{| class="wikitable"
+!colspan="6"|Shopping List
+|-
+|rowspan="2"|Bread & Butter
+|Pie
+|Buns
+|Danish
+|colspan="2"|Croissant
+|-
+|Cheese
+|colspan="2"|Ice cream
+|Butter
+|Yogurt
+|}
