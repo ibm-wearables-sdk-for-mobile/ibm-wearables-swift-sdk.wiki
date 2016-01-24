@@ -17,9 +17,9 @@ Scope
 
 
 {|style="width: 100%; font-size:70%" 
-|Domain
-|Features
-|Details
+!Domain
+!Features
+!Details
 |-
 |rowspan="9"|Device Connectivity
 |rowspan="2"|Device Connectivity SDK
