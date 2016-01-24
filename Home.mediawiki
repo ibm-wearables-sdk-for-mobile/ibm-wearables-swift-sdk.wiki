@@ -56,20 +56,20 @@ Scope
 |-
 
 
-|rowspan="2"|2
+|rowspan="2"|Ready-made connectors to the following devices:
 |3
 |-
 |4
 |-
 
-|rowspan="2"|2
+|rowspan="2"|Extensibility
 |3
 |-
 |4
 |-
 
 
-|rowspan="2"|2
+|rowspan="2"|Data dictionary
 |3
 |-
 |4
