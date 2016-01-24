@@ -20,13 +20,15 @@ Scope
 |Features
 |Details
 |-
-|rowspan="4"
-|Device Connectivity SDK
+|rowspan="4"|Device Connectivity SDK
 |-
+|Devce Connectivty SDK
 |Ready-made connectors to the following devices:
 |Extensibility
 |Data dictionary
 |-
-|Cheese
-|Ice cream
+|row
+|row
+|row
+|row
 |}
