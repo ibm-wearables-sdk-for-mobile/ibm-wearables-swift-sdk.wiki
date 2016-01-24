@@ -46,17 +46,17 @@ Scope
 {| class="wikitable"
 !colspan="6"|Shopping List
 |-
-|rowspan="5"|Bread & Butter
-|rowspan="2"|Pie
-|Buns
+|rowspan="5"|1
+|rowspan="2"|2
+|3
 |-
-|Cheese
+|4
 |-
-|Ice cream
-|Pie
-|Buns
+|5
+|6
+|7s
 |-
-|Cheese
-|Ice cream
+|8
+|9
 
 |}
