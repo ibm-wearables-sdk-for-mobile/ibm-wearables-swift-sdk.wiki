@@ -21,7 +21,7 @@ Scope
 |Features
 |Details
 |-
-|rowspan="10"|Device Connectivity
+|rowspan="9"|Device Connectivity
 |rowspan="2"|Device Connectivity SDK
 |1. Facilitates connectivity with Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
 |-
