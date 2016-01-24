@@ -18,14 +18,14 @@ Scope
 {| class="wikitable"
 !colspan="6"|Shopping List
 |-
-|rowspan="2"|Bread & Butter
+|rowspan="4"|Bread & Butter
 |Pie
 |Buns
 |Danish
-|colspan="2"|Croissant
+|Croissant
 |-
 |Cheese
-|colspan="2"|Ice cream
+|Ice cream
 |Butter
 |Yogurt
 |}
