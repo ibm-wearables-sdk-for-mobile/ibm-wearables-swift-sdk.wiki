@@ -22,13 +22,15 @@ Scope
 |-
 |rowspan="10"|Device Connectivity SDK
 |-
+|Facilitates connectivity with Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
+|Retrieves the raw data of the devices’ sensors.
+|-
 |rowspan="2"|Device Connectivty SDK
+
 |rowspan="4"|Ready-made connectors to the following devices:
 |rowspan="2"|Extensibility
 |Data dictionary
 |-
-|Facilitates connectivity with Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
-|Retrieves the raw data of the devices’ sensors.
 |1
 |2
 |3
@@ -36,4 +38,22 @@ Scope
 |1
 |2
 |Allows....
+|}
+
+
+
+
+{| class="wikitable"
+!colspan="6"|Shopping List
+|-
+|rowspan="2"|Bread & Butter
+|Pie
+|Buns
+|Danish
+|Croissant
+|-
+|Cheese
+|Ice cream
+|Butter
+|Yogurt
 |}
