@@ -65,13 +65,13 @@ Scope
 
 
 |rowspan="2"|Extensibility
-|1. A developer can utilize the SDK to build a custom connector in order to connect with other BLE devices.
+|1. A developer can utilize the SDK to build a custom interpretation algorithm in order to identify different types of phenomena.
 |-
 |2. A code sample is provided.
 |-
 
-|Data dictionary
-|Allows standardized utilization of inconsistently formatted data coming from different sensors while minimizing the burden on the developer.
+|Future: Gesture Recognition algorithm engine
+|Employs a cloud service to analyze a recorded flow of data  and generate an algorithm for identifying when the recorded gesture takes place.
 |-
 
 |-
