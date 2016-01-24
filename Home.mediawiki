@@ -33,5 +33,4 @@ Scope
 |-
 |Data dictionary
 |row
-|-
 |}
