@@ -41,16 +41,13 @@ Scope
 
 
 |rowspan="2"|Extensibility
-|3
+|1. A developer can utilize the SDK to build a custom connector in order to connect with other BLE devices.
 |-
-|4
+|2. A code sample is provided.
 |-
 
-
-|rowspan="2"|Data dictionary
-|3
-|-
-|4
+|Data dictionary
+|Allows standardized utilization of inconsistently formatted data coming from different sensors while minimizing the burden on the developer.
 |-
 
 
