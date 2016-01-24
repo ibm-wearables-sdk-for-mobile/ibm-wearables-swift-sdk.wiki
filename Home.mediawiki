@@ -48,8 +48,8 @@ Scope
 |Features
 |Details
 |-
-|rowspan="8"|1
-|rowspan="2"|2
+|rowspan="8"|Device Connectivity
+|rowspan="2"|Device Connectivity SDK
 |3
 |-
 |4
