@@ -13,7 +13,7 @@ This SDK facilitates the development of iOS apps that utilize Wearable or Nearab
   4. Interpreting raw data and identifying meaningful situations that can be acted upon.
 
 Scope
-=====
+===
 
 
 {|style="width: 100%; font-size:70%" class="wikitable"
