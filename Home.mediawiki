@@ -20,7 +20,7 @@ Scope
 |Features
 |Details
 |-
-|rowspan="4"|Device Connectivity SDK
+|rowspan="5"|Device Connectivity SDK
 |-
 |Device Connectivty SDK
 |x
@@ -32,5 +32,5 @@ Scope
 |x
 |-
 |Data dictionary
-|row
+|x
 |}
