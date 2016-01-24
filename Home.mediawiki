@@ -24,13 +24,15 @@ Scope
 |-
 |rowspan="2"|Device Connectivty SDK
 |1. Facilitates connectivity with Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
-|2. Retrieves the raw data of the devices’ sensors.|-
+|2. Retrieves the raw data of the devices’ sensors.
+|-
 |rowspan="2"|Ready-made connectors to the following devices:
 |x
 |x
 |-
 |rowspan="2"|Extensibility
-|x|x
+|x
+|x
 |-
 |rowspan="2"|Data dictionary
 |x
