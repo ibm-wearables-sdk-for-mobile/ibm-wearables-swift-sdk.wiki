@@ -22,28 +22,16 @@ Scope
 |-
 |rowspan="4"|Device Connectivity SDK
 |-
-|Devce Connectivty SDK
-|x
-|x
-|x
-|-
 |Device Connectivty SDK
-|x
-|x
 |x
 |-
 |Ready-made connectors to the following devices:
 |x
-|x
-|x
 |-
 |Extensibility
-|x
-|x
 |x
 |-
 |Data dictionary
 |row
-|row
-|row
+|-
 |}
