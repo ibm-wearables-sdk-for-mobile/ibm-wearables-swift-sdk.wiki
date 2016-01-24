@@ -15,40 +15,13 @@ This SDK facilitates the development of iOS apps that utilize Wearable or Nearab
 Scope
 =====
 
-{| class="wikitable"
-|Domain
-|Features
-|Details
-|-
-|rowspan="10"|Device Connectivity SDK
-|-
-|Facilitates connectivity with Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
-|Retrieves the raw data of the devices’ sensors.
-|-
-|rowspan="2"|Device Connectivty SDK
-
-|rowspan="4"|Ready-made connectors to the following devices:
-|rowspan="2"|Extensibility
-|Data dictionary
-|-
-|1
-|2
-|3
-|4
-|1
-|2
-|Allows....
-|}
-
-
-
 
 {| class="wikitable"
 |Domain
 |Features
 |Details
 |-
-|rowspan="8"|Device Connectivity
+|rowspan="10"|Device Connectivity
 |rowspan="2"|Device Connectivity SDK
 |1. Facilitates connectivity with Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
 |-
@@ -56,11 +29,16 @@ Scope
 |-
 
 
-|rowspan="2"|Ready-made connectors to the following devices:
+|rowspan="4"|Ready-made connectors to the following devices:
 |3
 |-
 |4
 |-
+|4
+|-
+|4
+|-
+
 
 |rowspan="2"|Extensibility
 |3
