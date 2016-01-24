@@ -16,7 +16,7 @@ Scope
 =====
 
 {| class="wikitable"
-!|Domain|Features|Details
+|Domain|Features|Details
 |-
 |rowspan="4"|Bread & Butter
 |Pie
