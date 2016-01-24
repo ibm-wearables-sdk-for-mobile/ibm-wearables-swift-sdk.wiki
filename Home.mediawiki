@@ -49,11 +49,7 @@ Scope
 |rowspan="2"|Bread & Butter
 |Pie
 |Buns
-|Danish
-|Croissant
 |-
 |Cheese
 |Ice cream
-|Butter
-|Yogurt
 |}
