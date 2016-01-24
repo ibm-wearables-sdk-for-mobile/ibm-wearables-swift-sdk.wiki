@@ -16,7 +16,7 @@ Scope
 =====
 
 
-{|  style="width: 100%; font-size:70%" class="wikitable"
+{|style="width: 100%; font-size:70%" class="wikitable"
 |Domain
 |Features
 |Details
@@ -49,6 +49,36 @@ Scope
 |Data dictionary
 |Allows standardized utilization of inconsistently formatted data coming from different sensors while minimizing the burden on the developer.
 |-
+
+|rowspan="10"|Device Connectivity
+|rowspan="2"|Device Connectivity SDK
+|1. Facilitates connectivity with Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
+|-
+|2. Retrieves the raw data of the devices’ sensors.
+|-
+
+
+|rowspan="4"|Ready-made connectors to the following devices:
+|1.  Texas Instruments SensorTag
+|-
+|2. Microsoft Band
+|-
+|3. GemSense
+|-
+|4.  Future: Apple Watch
+|-
+
+
+|rowspan="2"|Extensibility
+|1. A developer can utilize the SDK to build a custom connector in order to connect with other BLE devices.
+|-
+|2. A code sample is provided.
+|-
+
+|Data dictionary
+|Allows standardized utilization of inconsistently formatted data coming from different sensors while minimizing the burden on the developer.
+|-
+
 
 
 |}
