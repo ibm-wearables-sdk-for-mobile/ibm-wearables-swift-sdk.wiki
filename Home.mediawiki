@@ -51,20 +51,16 @@ Scope
 
 
 |-
-|rowspan="8"|Data Interpretation
+|rowspan="6"|Data Interpretation
 |Interpretation SDK
 |Facilitates the identification of real world phenomena from raw data.
 |-
 
 
-|rowspan="4"|Ready-made connectors to the following devices:
-|1.  Texas Instruments SensorTag
+|rowspan="2"|Ready-made interpreters
+|1.  Fall Detection
 |-
-|2. Microsoft Band
-|-
-|3. GemSense
-|-
-|4.  Future: Apple Watch
+|2. TBD
 |-
 
 
