@@ -46,7 +46,7 @@ Scope
 {| class="wikitable"
 !colspan="6"|Shopping List
 |-
-|rowspan="5"|1
+|rowspan="4"|1
 |rowspan="4"|2
 |3
 |-
