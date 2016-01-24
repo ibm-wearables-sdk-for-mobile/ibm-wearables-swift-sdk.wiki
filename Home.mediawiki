@@ -30,13 +30,13 @@ Scope
 
 
 |rowspan="4"|Ready-made connectors to the following devices:
-|3
+|1.  Texas Instruments SensorTag
 |-
-|4
+|2. Microsoft Band
 |-
-|4
+|3. GemSense
 |-
-|4
+|4.  Future: Apple Watch
 |-
 
 
