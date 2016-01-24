@@ -16,7 +16,7 @@ Scope
 ===
 
 
-{|style="width: 100%; font-size:70%" class="wikitable"
+{|style="width: 100%; font-size:70%" 
 |Domain
 |Features
 |Details
