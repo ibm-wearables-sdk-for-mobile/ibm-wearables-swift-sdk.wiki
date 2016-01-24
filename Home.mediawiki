@@ -50,8 +50,6 @@ Scope
 |rowspan="2"|Pie
 |Buns
 |-
-|-buns2
-|-
 |Cheese
 |Ice cream
 |-
