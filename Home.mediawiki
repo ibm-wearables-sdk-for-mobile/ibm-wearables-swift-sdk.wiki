@@ -18,7 +18,7 @@ Scope
 {| class="wikitable"
 !colspan="6"|Shopping List
 |-
-|rowspan="2"|Bread & Butter
+|rowspan="2"|Device Connectivity
 |Pie
 |Buns
 |Danish
