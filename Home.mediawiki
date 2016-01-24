@@ -54,7 +54,6 @@ Scope
 |-
 
 |-
-|rowspan="4"|1
 |rowspan="2"|2
 |3
 |-
