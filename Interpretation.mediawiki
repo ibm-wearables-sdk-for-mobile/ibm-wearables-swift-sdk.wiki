@@ -44,7 +44,7 @@ To understand the process of defining a new custom interpretation, let's create 
 '''Description of the interpretation:''' Identify a situation of high temperature (occurs when the temperature measured by the sensor exceeds 80°F).
 
 
- **Example:** `HightTemperatureDetection` class
+''Example:'' <tt>HightTemperatureDetection</tt> class
  
      //Step 1: create class that extends BaseInterpretation
      class HighTemperatureDetection : BaseInterpretation {
