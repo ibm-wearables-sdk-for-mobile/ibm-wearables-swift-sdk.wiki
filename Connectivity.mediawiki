@@ -61,7 +61,6 @@ Example: Register listener for the accelerometer sensor
      //register the listener function
      
      controller.sensors.accelerometer.registerListener(accelerometerDataListener)
- 
      
      //this function will be called each time accelerometer data is changed
      
