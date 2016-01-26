@@ -4,7 +4,9 @@ Connecting to the device
 -----------------------
 
 
-To connect to the device, simply create an instance of the device's class and call the connect method of the controller. For example:
+To connect to the device, simply create an instance of the device's class and call the connect method of the controller.
+
+**Example: Start the connect process to the SensorTag Device**
 ```swift
 let sensorTagDevice = SensorTag()
 controller.connect(sensorTag)
