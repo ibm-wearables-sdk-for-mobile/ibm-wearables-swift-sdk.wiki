@@ -86,8 +86,7 @@ Example: Register two different listeners for the temperature sensor
      //register the second listener
      
      controller.sensors.temperature.registerListener(temperatureUpdatedAnalytics)
- 
- 
+   
      func temperatureUpdatedUI(data: TemperatureData) {
          let temperature = data.temperature  //use the temperature to update the UI}
      
