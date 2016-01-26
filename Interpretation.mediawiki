@@ -7,8 +7,8 @@ To interpret the data you can register interpretation classes in the `MobileEdge
 
 
 Registration of an interpretation usually requires two steps:
-1. Register the interpretation class in the <tt>MobileEdgeController</tt>.
-2. Register the interpretation listener  to receive notifications when interpretation occurs.
+#Register the interpretation class in the <tt>MobileEdgeController</tt>.
+#Register the interpretation listener  to receive notifications when interpretation occurs.
 
 
 Both of these steps can be achieved using a single call to the <tt>registerInterpretation</tt> method of the <tt>MobileEdgeController</tt> class
