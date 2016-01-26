@@ -71,10 +71,10 @@ To understand the process of defining a new custom interpretation, let's create 
 
 Once you have created your custom interpretation, you can register it as described in the previous section.
 
- **Example:** Define custom `HighTemperatureDetection` interpretation
+ **Example:** Define custom <tt>HighTemperatureDetection</tt> interpretation
  
-     //create new instance of the 'HighTemperatureDetection' class 
-     //and register it with the listener function 'highTemperatureDetected'
+     //create new instance of the HighTemperatureDetection class 
+     //and register it with the listener function highTemperatureDetected
      
      controller.registerInterpretation(HighTemperatureDetection(), 
             withListener: highTemperatureDetected)
