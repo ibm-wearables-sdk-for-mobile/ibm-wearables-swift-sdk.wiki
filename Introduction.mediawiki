@@ -76,10 +76,10 @@ It handles these key aspects of utilizing these devices:
 Xcode 7.1 or higher
 
 
-=Key Resources provided=
+==Key Resources provided==
 
 
-==Device Connectors==
+===Device Connectors===
 
 Each device connector supports a specific physical Wearable/Nearable device. For example, the device connector `SensorTag` class supports the Texas Instruments SensorTag device.
 
@@ -94,7 +94,7 @@ Each device can have several sensors. The `sensors` class defines a number of ty
     controller.sensors.accelerometer.registerListener(accelerometerDataListener)
 
 
-==Interpretations==
+===Interpretations===
 
 Each interpretation algorithm processes the sensors' data using an interpretation algorithm for identifying a specific situation. For example, the `FallDetection()` class identifies a device fall event based on analysis of motion data coming from an accelerometer sensor.
 
