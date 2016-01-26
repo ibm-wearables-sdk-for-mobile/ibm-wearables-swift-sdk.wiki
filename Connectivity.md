@@ -67,23 +67,23 @@ To start receiving the sensor data you should follow the following steps
 
 Sensor types are chosen through `sensors` variable of the <tt>MobileEdgeController</tt>.
 
-The listener data output is sent to the user-defined listener function.
+The user-defined listener function will be called every time the sensors data is changed.
 
 
 **Example:** Register listener for the accelerometer sensor
 ```swift 
-     //register the listener function
+
+//register the listener function
+controller.sensors.accelerometer.registerListener(accelerometerDataListener)
      
-     controller.sensors.accelerometer.registerListener(accelerometerDataListener)
+//this function will be called each time accelerometer data is changed
      
-     //this function will be called each time accelerometer data is changed
-     
-     func accelerometerDataListener(data: AccelerometerData){ 
-         print("Accelerometer Data")
-         print("X = \(data.x)")
-         print("Y = \(data.y)")
-         print("Z = \(data.z)")
-     }
+func accelerometerDataListener(data: AccelerometerData){ 
+     print("Accelerometer Data")
+     print("X = \(data.x)")
+     print("Y = \(data.y)")
+     print("Z = \(data.z)")
+}
 ```
 
 
