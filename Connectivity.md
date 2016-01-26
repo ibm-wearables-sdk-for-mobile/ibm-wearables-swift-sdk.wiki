@@ -28,21 +28,26 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
       
     override func viewDidLoad() {
         super.viewDidLoad()
-      
- controller.delegate = self
+
+        controller.delegate = self
         sensorTag = SensorTag()
         controller.connect(sensorTag)
     }
       
-  func connectionStatusChanged(deviceName: String, 
-                  withStatus status: ConnectionStatus) {
-      
-    switch status {
-      case .Connected:    //handle successful connection to the device
-      
-      case .Disconnected: //handle disconnection from the device
-      
-      case .Unavailable:  //can't connect to the device   
+  func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
+        
+        switch status{
+        case .Connected:
+            //Succesfull connections to a device
+            
+        case .Disconnected:
+            //Disconation from the device
+            
+        case .BluetoothUnavailable:
+            //Bluetooth of the mobile device is unavalible
+            
+        case .DeviceUnavailable:
+            //The device is unavalible
         }
     }
  }
