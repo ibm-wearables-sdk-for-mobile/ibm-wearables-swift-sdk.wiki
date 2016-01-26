@@ -73,11 +73,10 @@ The user-defined listener function will be called every time the sensors data is
 **Example:** Register listener for the accelerometer sensor
 ```swift 
 
-//register the listener function
+//register the listener function using the contoller
 controller.sensors.accelerometer.registerListener(accelerometerDataListener)
      
 //this function will be called each time accelerometer data is changed
-     
 func accelerometerDataListener(data: AccelerometerData){ 
      print("Accelerometer Data")
      print("X = \(data.x)")
