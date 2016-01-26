@@ -1,6 +1,5 @@
 
-Connectivity
-==========
+
 Connecting to the device
 ----------------------------------
 
