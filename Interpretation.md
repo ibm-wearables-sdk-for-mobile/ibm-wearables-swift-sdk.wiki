@@ -59,8 +59,7 @@ class HighTemperatureDetection : BaseInterpretation {
      
       //Step 3: register the interpretation to use the temperature sensor
       override func registerForEvents(sensors: Sensors) {
-
-          //here you define that use of the temperature sensor
+          //here you define that the interpretation will use only the temperature sensor
           sensors.temperature.registerListener(temperatureDataChanged)
       }
      
