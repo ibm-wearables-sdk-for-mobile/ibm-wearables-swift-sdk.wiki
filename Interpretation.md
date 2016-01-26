@@ -41,33 +41,34 @@ To create a new interpretation class, follow these steps:
 3. Register listeners for the sensors required by your interpretation.
 4. Implement the logic of the interpretation.
 
-To understand the process of defining a new custom interpretation, let's create a new interpretation `HighTemperatureDetection`.
+To understand the process of defining a new custom interpretation class, let's create a new example interpretation named `HighTemperatureDetection`.
 
 **Description of the interpretation:** Identify a situation of high temperature (occurs when the temperature measured by the sensor exceeds 80°F).
 
 
 **Example:** `HightTemperatureDetection` class
 ```swift 
-     //Step 1: create class that extends BaseInterpretation
-     class HighTemperatureDetection : BaseInterpretation {
-         init(){
-            //Step 2: initialize the class using a custom interpretation name
-      super.init(interpretationName: "High Temperature Detection")
-         }
-     
-         //Step 3: register the interpretation to use the temperature sensor
-      override func registerForEvents(sensors: Sensors) {
-             sensors.temperature.registerListener(temperatureDataChanged)
-         }
-     
-         //Step 4: implement the logic of the interpretation
-      func temperatureDataChanged(data:TemperatureData){        
-             if (data.temperature > 80){
-                 notifyResult()  //calls the interpretation listener
+
+//Step 1: create class that extends BaseInterpretation
+class HighTemperatureDetection : BaseInterpretation {
+      
+      init(){
+          //Step 2: init the class using a custom interpretation name
+          super.init(interpretationName: "High Temperature Detection")
       }
-         }
      
-     }
+      //Step 3: register the interpretation to use the temperature sensor
+      override func registerForEvents(sensors: Sensors) {
+          sensors.temperature.registerListener(temperatureDataChanged)
+      }
+     
+      //Step 4: implement the logic of the interpretation
+      func temperatureDataChanged(data:TemperatureData){        
+          if (data.temperature > 80){
+              notifyResult()  //calls the interpretation listener
+          }
+      }
+}
 ```
 
 Once you have created your custom interpretation, you can register it as described in the previous section.
