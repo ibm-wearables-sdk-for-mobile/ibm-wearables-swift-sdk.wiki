@@ -23,7 +23,7 @@ let fallDetection = FallDetection()
 //register an instance of 'FallDetection' with listener function 'fallDetected'
 controller.registerInterpretation(fallDetection, withListener: fallDetected)
      
-//this function will be called when a fall is detected
+//this function will be called when a fall of the device is detected
 func fallDetected(additonalInfo: AnyObject!) {
      print("A fall of the device was detected!")     
 }
@@ -59,11 +59,16 @@ class HighTemperatureDetection : BaseInterpretation {
      
       //Step 3: register the interpretation to use the temperature sensor
       override func registerForEvents(sensors: Sensors) {
+
+          //here you define that use of the temperature sensor
           sensors.temperature.registerListener(temperatureDataChanged)
       }
      
       //Step 4: implement the logic of the interpretation
-      func temperatureDataChanged(data:TemperatureData){        
+      func temperatureDataChanged(data:TemperatureData){
+          
+          //this method will be called every time the temperature is changed.
+          //here you decide how to act once the temperature data is changed
           if (data.temperature > 80){
               notifyResult()  //calls the interpretation listener
           }
