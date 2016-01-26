@@ -53,7 +53,7 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
 ```
 	
 	
-Read the sensor data
+Read the sensors data
 ===================
 
 
