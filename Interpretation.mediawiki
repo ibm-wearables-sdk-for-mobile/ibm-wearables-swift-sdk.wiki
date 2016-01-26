@@ -34,11 +34,11 @@ Both of these steps can be achieved using a single call to the <tt>registerInter
 
 You can define your own interpretation classes and register them using the <tt>MobileEdgeController</tt> class.
 
- To create a new interpretation class, follow these steps:
- 1. Create a class that extends the <tt>BaseInterpretation</tt> class.
- 2. Initialize your class with a name relevant to the type of interpretation (for example "High Temperature Detection").
- 3. Register listeners for the sensors required by your interpretation.
- 4. Implement the logic of the interpretation.
+To create a new interpretation class, follow these steps:
+#Create a class that extends the <tt>BaseInterpretation</tt> class.
+#Initialize your class with a name relevant to the type of interpretation (for example "High Temperature Detection").
+#Register listeners for the sensors required by your interpretation.
+#Implement the logic of the interpretation.
 
 To understand the process of defining a new custom interpretation, let's create a new interpretation <tt>HighTemperatureDetection</tt>.
 
