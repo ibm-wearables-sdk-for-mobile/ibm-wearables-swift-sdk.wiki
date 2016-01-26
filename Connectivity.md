@@ -112,7 +112,7 @@ Once you have registered all the listeners to the sensors you are interested in,
 **Example:** Connecting to the device and receiving accelerometer data
 ```swift 
 class ViewController: UIViewController, ConnectionStatusDelegate {     
-    let controller = MobileEdgeController();
+    let controller = MobileEdgeController()
     let sensorTag = SensorTag()
 
     override func viewDidLoad() {
@@ -138,14 +138,20 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
     }
      
     func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
-     
-             switch status {
-                 case .Connected:
-                     //handle disconnection from the device case .Disconnected:
-                     //handle disconnection from the device case .Unavailable:
-                     //in case device is unavailable for connection }
-         }
-     }
+        switch status{
+        case .Connected:
+            //Succesfull connections to a device
+            
+        case .Disconnected:
+            //Disconation from the device
+            
+        case .BluetoothUnavailable:
+            //Bluetooth of the mobile device is unavalible
+            
+        case .DeviceUnavailable:
+            //The device is unavalible
+        }
+    }
 ```
 
 Define custom connector
