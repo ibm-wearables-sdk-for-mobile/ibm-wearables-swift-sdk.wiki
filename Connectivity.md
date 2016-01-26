@@ -117,8 +117,8 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-     
         controller.delegate = self
+
         //register the listener function for accelerometer
         controller.sensors.accelerometer.registerListener(accelerometerDataListener)
      
