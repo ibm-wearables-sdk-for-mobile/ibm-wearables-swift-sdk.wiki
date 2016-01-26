@@ -2,18 +2,18 @@
 
 After a successful connection to the device and turning on the sensors, you can interpret the data that is received from device.
 
-To interpret the data you can register interpretation classes in the <tt>MobileEdgeController</tt> class.Register interpretation
+To interpret the data you can register interpretation classes using the <tt>MobileEdgeController</tt> class.
 
-
-Registration
+Registration of the Interpretation class
 ===========
-Registration of an interpretation usually requires two steps:
+Registration of an interpretation usually requires three steps:
 
-1. Register the interpretation class in the `MobileEdgeController`.
-2. Register the interpretation listener  to receive notifications when interpretation occurs.
+1. Create an instance of your interpretation class.
+2. Register a listener to the new created instance to receive notifications when interpretation occurs.
+3. Register the new created interpretation class in the system using the `MobileEdgeController`.
 
 
-Both of these steps can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController` class.
+The registration of the interpretation class can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController`.
 
 **Example:** Registering Fall Detection Interpretation
 ```swift 
@@ -93,5 +93,4 @@ Once you have created your custom interpretation, you can register it as describ
      
      }
 ```
-
 
