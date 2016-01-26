@@ -7,5 +7,5 @@
     * [[Advanced Topics]]
   * **Recording Application**
     * [[User Guide]]
-    * [[Using the gestures]]
+    * [[Using The Gestures]]
 
