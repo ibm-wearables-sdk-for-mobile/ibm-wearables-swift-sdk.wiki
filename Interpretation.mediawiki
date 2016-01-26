@@ -13,7 +13,7 @@ Registration of an interpretation usually requires two steps:
 
 Both of these steps can be achieved using a single call to the <tt>registerInterpretation</tt> method of the <tt>MobileEdgeController</tt> class.
 
-Example: Registering Fall Detection Interpretation
+''Example:'' Registering Fall Detection Interpretation
  
      //create new instance of the 'FallDetection' class and register it with 
      //the listener function 'fallDetected' as defined below
