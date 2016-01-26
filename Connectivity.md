@@ -23,7 +23,7 @@ puts markdown.to_html
 
 
 
-''''swift 
+```swift
 class ViewController: UIViewController, ConnectionStatusDelegate {
     let controller = MobileEdgeController();
       
@@ -47,7 +47,7 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
         }
     }
  }
-'''
+```
 	
 	
 ==Read the sensor data==
