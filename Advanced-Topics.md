@@ -9,11 +9,13 @@ it is recommended to update the name of the device using the contractor of the c
 
 **Example:** Update the device name in the custom connector
 ```swift
-
-public override init(){
-    super.init()
-    self.deviceName = "New Device Name"
+public class CustomExampleConnector : DeviceConnector{
+    public override init(){
+        super.init()
+        self.deviceName = "New Device Name"
+    }
 }
+
  
 ```
 
