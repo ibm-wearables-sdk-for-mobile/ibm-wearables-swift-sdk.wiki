@@ -93,7 +93,6 @@ Example: Register two different listeners for the temperature sensor
      func temperatureUpdatedAnalytics(data: TemperatureData) {
          let temperature = data.temperature  //use the temperature for analytics}
 
- 
 Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on.
 
 The listeners and their functions will then start to receive data.
