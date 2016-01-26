@@ -1,7 +1,6 @@
 
 ==Purpose==
 
-
 This SDK facilitates the development of iOS apps that utilize Wearable or Nearable Devices. It helps developing those apps in just a fraction of the time and requiring only minimal knowledge of the Wearable/Nearable domain.
 It handles these key aspects of utilizing these devices:
 #Connecting to the Wearable/Nearable Devices.
