@@ -127,8 +127,7 @@ The listeners and their functions will then start to receive data.
                  print("Z = \(data.z)")
              }
      
-         func connectionStatusChanged(deviceName: String, 
-	             withStatus status: ConnectionStatus) {
+         func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
      
              switch status {
                  case .Connected:
