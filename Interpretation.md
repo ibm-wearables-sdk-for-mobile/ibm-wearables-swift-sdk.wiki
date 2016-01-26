@@ -8,6 +8,7 @@ To interpret the data you can register interpretation classes in the <tt>MobileE
 Registration
 ===========
 Registration of an interpretation usually requires two steps:
+
 1. Register the interpretation class in the `MobileEdgeController`.
 2. Register the interpretation listener  to receive notifications when interpretation occurs.
 
@@ -37,6 +38,7 @@ Define a custom interpretation
 You can define your own interpretation classes and register them using the <tt>MobileEdgeController</tt> class.
 
 To create a new interpretation class, follow these steps:
+
 1. Create a class that extends the `BaseInterpretation` class.
 2. Initialize your class with a name relevant to the type of interpretation (for example "High Temperature Detection").
 3. Register listeners for the sensors required by your interpretation.
