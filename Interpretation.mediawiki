@@ -13,7 +13,7 @@ Registration of an interpretation usually requires two steps:
 
 Both of these steps can be achieved using a single call to the <tt>registerInterpretation</tt> method of the <tt>MobileEdgeController</tt> class.
 
- **Example:** Registering Fall Detection Interpretation
+Example: Registering Fall Detection Interpretation
  
      //create new instance of the 'FallDetection' class and register it with 
      //the listener function 'fallDetected' as defined below
@@ -31,7 +31,6 @@ Both of these steps can be achieved using a single call to the <tt>registerInter
 
 ==Define a custom interpretation==
 
-
 You can define your own interpretation classes and register them using the <tt>MobileEdgeController</tt> class.
 
 To create a new interpretation class, follow these steps:
@@ -42,7 +41,7 @@ To create a new interpretation class, follow these steps:
 
 To understand the process of defining a new custom interpretation, let's create a new interpretation <tt>HighTemperatureDetection</tt>.
 
-**Description of the interpretation:** Identify a situation of high temperature (occurs when the temperature measured by the sensor exceeds 80°F).
+'''Description of the interpretation:''' Identify a situation of high temperature (occurs when the temperature measured by the sensor exceeds 80°F).
 
 
  **Example:** `HightTemperatureDetection` class
