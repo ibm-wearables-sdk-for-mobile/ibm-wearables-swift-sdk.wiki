@@ -24,18 +24,17 @@ You can delegate the connection status to any class that confirms <tt>Connection
 
 ```swift
 class ViewController: UIViewController, ConnectionStatusDelegate {
-    let controller = MobileEdgeController();
+    let controller = MobileEdgeController()
+    let sensorTag = SensorTag()
       
     override func viewDidLoad() {
         super.viewDidLoad()
 
         controller.delegate = self
-        sensorTag = SensorTag()
         controller.connect(sensorTag)
     }
       
   func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
-        
         switch status{
         case .Connected:
             //Succesfull connections to a device
