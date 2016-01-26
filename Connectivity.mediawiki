@@ -48,9 +48,9 @@ You can delegate the connection status to any class that confirms <tt>Connection
 
 To start receiving the sensor data you should follow the following steps
 
-    1. Connect to a device.
-    2. Register a listener to a specific sensor.
-    3. Turn the specific sensor on.
+#Connect to a device.
+#Register a listener to a specific sensor.
+#Turn the specific sensor on.
 
 Sensor types are chosen through `sensors` variable of the <tt>MobileEdgeController</tt>.
 
