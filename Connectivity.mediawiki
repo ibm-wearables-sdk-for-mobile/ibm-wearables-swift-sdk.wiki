@@ -9,7 +9,7 @@ To connect to the device, simply create an instance of the device's class and ca
     controller.connect(sensorTag)
 
 
-You can delegate the connection status to any class that confirms `ConnectionStatusDelegate`.
+You can delegate the connection status to any class that confirms <code>ConnectionStatusDelegate</code>.
 
 	
 
