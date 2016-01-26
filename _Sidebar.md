@@ -7,4 +7,4 @@
     * [[Connectivity]]
       * [[Setup]]
       * [[API]]
-    * [[Connectivity]]
+    * [[Interpretation]]
