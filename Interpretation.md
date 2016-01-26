@@ -1,5 +1,4 @@
-Interpretation
-===============
+
 
 After a successful connection to the device and turning on the sensors, you can interpret the data that is received from device.
 
