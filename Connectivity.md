@@ -137,7 +137,7 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
          print("Z = \(data.z)")
     }
      
-    func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
+    func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus){
         switch status{
         case .Connected:
             //Succesfull connections to a device
