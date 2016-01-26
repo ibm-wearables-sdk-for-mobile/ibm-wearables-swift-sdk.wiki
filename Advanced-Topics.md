@@ -14,18 +14,10 @@ public class CustomExampleConnector : DeviceConnector{
         super.init()
         self.deviceName = "New Device Name"
     }
-}
-
-
-2. Override function named `getSupportedSensors` to return all the sensor types that the new device supports.
- 
+} 
 ```
 
-public override init(){
-        super.init()
-        self.deviceName = "Microsoft Band"
-        MSBClientManager.sharedManager().delegate = self
-    }
+2. Override function named `getSupportedSensors` to return all the sensor types that the new device supports.
 
 
 
