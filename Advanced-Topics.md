@@ -20,3 +20,10 @@ public class CustomExampleConnector : DeviceConnector{
 ```
 
 * Override function named `getSupportedSensors` to return all the sensor types that the new device supports.
+
+**Example:** return the a list of the supported devices
+```swift
+override public func getSupportedSensors() -> [SensorType]{
+      return [.Accelerometer,.Gyroscope] //And more...
+} 
+```
