@@ -17,8 +17,10 @@ The registration of the interpretation class can be achieved using a single call
 
 **Example:** Registering Fall Detection Interpretation
 ```swift 
-//create new instance of the 'FallDetection' class and register it with 
-//the listener function 'fallDetected' as defined below
+//create new instance of the 'FallDetection' class 
+let fallDetection = FallDetection()
+
+//register an instance of 'FallDetection' with listener function 'fallDetected'
 controller.registerInterpretation(FallDetection(), withListener: fallDetected)
      
 //this function will be called when a fall is detected
