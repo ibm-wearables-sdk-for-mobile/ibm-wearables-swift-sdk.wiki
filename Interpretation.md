@@ -21,7 +21,7 @@ The registration of the interpretation class can be achieved using a single call
 let fallDetection = FallDetection()
 
 //register an instance of 'FallDetection' with listener function 'fallDetected'
-controller.registerInterpretation(FallDetection(), withListener: fallDetected)
+controller.registerInterpretation(fallDetection, withListener: fallDetected)
      
 //this function will be called when a fall is detected
 func fallDetected(additonalInfo: AnyObject!) {
@@ -90,4 +90,3 @@ Once you have created your custom interpretation, you can register it as describ
      
      }
 ```
-
