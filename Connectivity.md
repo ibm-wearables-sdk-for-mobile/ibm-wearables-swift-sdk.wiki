@@ -15,6 +15,14 @@ You can delegate the connection status to any class that confirms <tt>Connection
 
 ''Example:'' Connecting to a device and handling the delegation of the connection status	 
   
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
+
+
+
 ''''swift 
 class ViewController: UIViewController, ConnectionStatusDelegate {
     let controller = MobileEdgeController();
