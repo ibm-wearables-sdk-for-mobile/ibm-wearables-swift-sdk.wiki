@@ -2,7 +2,7 @@
 
 After a successful connection to the device and turning on the sensors, you can interpret the data that is received from device.
 
-To interpret the data you can register interpretation classes in the `MobileEdgeController` class.
+To interpret the data you can register interpretation classes in the <tt>MobileEdgeController</tt> class.
 ==Register interpretation==
 
 
