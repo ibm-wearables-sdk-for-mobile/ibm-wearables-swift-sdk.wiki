@@ -86,62 +86,58 @@ func accelerometerDataListener(data: AccelerometerData){
 ```
 
 
-Note: you can register more that one listener for each type of sensor, and write a custom function for each.
+Note: you can register more that one listener for each type of sensor.
 
 
 **Example:** Register two different listeners for the temperature sensor
 ```swift 
-     //register the first listener
+//register the first listener
+controller.sensors.temperature.registerListener(temperatureUpdatedUI)
  
-     controller.sensors.temperature.registerListener(temperatureUpdatedUI)
- 
-     //register the second listener
-     
-     controller.sensors.temperature.registerListener(temperatureUpdatedAnalytics)
+//register the second listener
+controller.sensors.temperature.registerListener(temperatureUpdatedAnalytics)
    
-     func temperatureUpdatedUI(data: TemperatureData) {
-         let temperature = data.temperature  //use the temperature to update the UI}
+func temperatureUpdatedUI(data: TemperatureData) {
+     let temperature = data.temperature  //use the temperature to update the UI
+}
      
-     func temperatureUpdatedAnalytics(data: TemperatureData) {
-         let temperature = data.temperature  //use the temperature for analytics}
+func temperatureUpdatedAnalytics(data: TemperatureData) {
+     let temperature = data.temperature  //use the temperature for analytics
+}
 ```
 
-Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on.
-
-The listeners and their functions will then start to receive data.
+Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on, then the listeners functions will then start to receive data.
 
 
 **Example:** Connecting to the device and receiving accelerometer data
 ```swift 
-     class ViewController: UIViewController, ConnectionStatusDelegate {
+class ViewController: UIViewController, ConnectionStatusDelegate {     
+    let controller = MobileEdgeController();
+    let sensorTag = SensorTag()
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
      
-         let controller = MobileEdgeController();
+        controller.delegate = self
+        //register the listener function for accelerometer
+        controller.sensors.accelerometer.registerListener(accelerometerDataListener)
      
-         override func viewDidLoad() {
-             super.viewDidLoad()
+        //connect to the device
+        controller.connect(sensorTag)
+
+        //turn the accelerometer sensor on 
+        controller.sensors.accelerometer.on()
+    }
      
-             controller.delegate = self
-      //register the listener function for accelerometer
-      controller.sensors.accelerometer.registerListener(accelerometerDataListener)
+    //this function will be called each time accelerometer data of a sensor is changed 
+    func accelerometerDataListener(data: AccelerometerData){
+         print("Accelerometer Data")
+         print("X = \(data.x)")
+         print("Y = \(data.y)")
+         print("Z = \(data.z)")
+    }
      
-             let sensorTag = SensorTag()
-             controller.connect(sensorTag)
-             
-             //turn the accelerometer sensor on 
-             controller.sensors.accelerometer.on()
-         }
-     
-       //this function will be called each time accelerometer data of a sensor 
-       //is changed 
-       func accelerometerDataListener(data: AccelerometerData){
-                 print("Accelerometer Data")
-                 print("X = \(data.x)")
-                 print("Y = \(data.y)")
-                 print("Z = \(data.z)")
-             }
-     
-         func connectionStatusChanged(deviceName: String, 
-                                withStatus status: ConnectionStatus) {
+    func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
      
              switch status {
                  case .Connected:
