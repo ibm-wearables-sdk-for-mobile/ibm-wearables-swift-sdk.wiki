@@ -13,31 +13,31 @@ You can delegate the connection status to any class that confirms `ConnectionSta
 
 	
 
-> **Example:** Connecting to a device and handling the delegation of the connection status	 
-> 
->     class ViewController: UIViewController, ConnectionStatusDelegate {
->         let controller = MobileEdgeController();
->     
->         override func viewDidLoad() {
->             super.viewDidLoad()
->     
->      controller.delegate = self
->             sensorTag = SensorTag()
->             controller.connect(sensorTag)
->         }
->     
->        func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
->     
->             switch status {
->             case .Connected:    //handle successful connection to the device
->     
->             case .Disconnected: //handle disconnection from the device
->     
->             case .Unavailable:  //can't connect to the device
->     
->             }
->         }
->     }
+**Example:** Connecting to a device and handling the delegation of the connection status	 
+  
+     class ViewController: UIViewController, ConnectionStatusDelegate {
+          let controller = MobileEdgeController();
+      
+          override func viewDidLoad() {
+              super.viewDidLoad()
+      
+       controller.delegate = self
+              sensorTag = SensorTag()
+              controller.connect(sensorTag)
+          }
+      
+         func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus) {
+      
+              switch status {
+              case .Connected:    //handle successful connection to the device
+      
+              case .Disconnected: //handle disconnection from the device
+      
+              case .Unavailable:  //can't connect to the device
+      
+              }
+          }
+      }
 
 	
 	
