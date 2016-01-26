@@ -27,3 +27,6 @@ override public func getSupportedSensors() -> [SensorType]{
       return [.Accelerometer,.Gyroscope] //And more...
 } 
 ```
+
+
+* 
