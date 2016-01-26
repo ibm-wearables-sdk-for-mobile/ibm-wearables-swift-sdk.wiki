@@ -124,9 +124,6 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
      
         //connect to the device
         controller.connect(sensorTag)
-
-        //turn the accelerometer sensor on 
-        controller.sensors.accelerometer.on()
     }
      
     //this function will be called each time accelerometer data of a sensor is changed 
@@ -140,8 +137,9 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
     func connectionStatusChanged(deviceName:String, withStatus status:ConnectionStatus){
         switch status{
         case .Connected:
-            //Succesfull connections to a device
-            
+            //turn the accelerometer sensor on once connected to the device 
+            controller.sensors.accelerometer.on()
+        
         case .Disconnected:
             //Disconnected from the device
             
