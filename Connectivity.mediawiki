@@ -15,7 +15,7 @@ You can delegate the connection status to any class that confirms <tt>Connection
 
 ''Example:'' Connecting to a device and handling the delegation of the connection status	 
   
-```swift 
+''''swift 
 class ViewController: UIViewController, ConnectionStatusDelegate {
     let controller = MobileEdgeController();
       
@@ -39,7 +39,7 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
         }
     }
  }
-```
+'''
 	
 	
 ==Read the sensor data==
