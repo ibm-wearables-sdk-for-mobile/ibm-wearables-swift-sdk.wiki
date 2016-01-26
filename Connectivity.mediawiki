@@ -13,7 +13,7 @@ You can delegate the connection status to any class that confirms `ConnectionSta
 
 	
 
-**Example:** Connecting to a device and handling the delegation of the connection status	 
+Example: Connecting to a device and handling the delegation of the connection status	 
   
      class ViewController: UIViewController, ConnectionStatusDelegate {
           let controller = MobileEdgeController();
