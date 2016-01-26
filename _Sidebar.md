@@ -5,3 +5,7 @@
     * [[Connectivity]]
     * [[Interpretation]]
     * [[Advanced Topics]]
+  * **Recording Application**
+    * [[User Guide]]
+    * [[Using the gestures]]
+
