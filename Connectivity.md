@@ -130,14 +130,14 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
     }
      
     //this function will be called each time accelerometer data of a sensor is changed 
-    func accelerometerDataListener(data: AccelerometerData){
+    func accelerometerDataListener(data:AccelerometerData){
          print("Accelerometer Data")
          print("X = \(data.x)")
          print("Y = \(data.y)")
          print("Z = \(data.z)")
     }
      
-    func connectionStatusChanged(deviceName: String, withStatus status: ConnectionStatus){
+    func connectionStatusChanged(deviceName:String, withStatus status:ConnectionStatus){
         switch status{
         case .Connected:
             //Succesfull connections to a device
