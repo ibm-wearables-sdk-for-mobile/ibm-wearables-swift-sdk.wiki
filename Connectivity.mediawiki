@@ -1,7 +1,7 @@
 
 
-Connecting to the device
-----------------------------------
+==Connecting to the device==
+
 
 To connect to the device, simply create an instance of the device's class and call the connect method of the controller. For example:
 
@@ -41,8 +41,8 @@ You can delegate the connection status to any class that confirms `ConnectionSta
 
 	
 	
-Read the sensor data
------------------------------
+==Read the sensor data==
+
 
 `MobileEdgeController` allows you to read specific sensor data independent of the device type.
 
@@ -141,6 +141,6 @@ The listeners and their functions will then start to receive data.
 >         }
 >     }
 
-Define custom connector
------------------------------------
+==Define custom connector==
+
 [eh: to be completed]
