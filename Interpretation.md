@@ -2,22 +2,23 @@
 
 After a successful connection to the device and turning on the sensors, you can interpret the data that is received from device.
 
-To interpret the data you can register interpretation classes in the <tt>MobileEdgeController</tt> class.
-==Register interpretation==
+To interpret the data you can register interpretation classes in the <tt>MobileEdgeController</tt> class.Register interpretation
 
 
+Registration
+===========
 Registration of an interpretation usually requires two steps:
-#Register the interpretation class in the <tt>MobileEdgeController</tt>.
-#Register the interpretation listener  to receive notifications when interpretation occurs.
+1. Register the interpretation class in the `MobileEdgeController`.
+2. Register the interpretation listener  to receive notifications when interpretation occurs.
 
 
-Both of these steps can be achieved using a single call to the <tt>registerInterpretation</tt> method of the <tt>MobileEdgeController</tt> class.
+Both of these steps can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController` class.
 
-''Example:'' Registering Fall Detection Interpretation
- 
-     //create new instance of the 'FallDetection' class and register it with 
-     //the listener function 'fallDetected' as defined below
-     
+**Example:** Registering Fall Detection Interpretation
+```swift 
+//create new instance of the 'FallDetection' class and register it with 
+//the listener function 'fallDetected' as defined below
+    
      controller.registerInterpretation(FallDetection(), withListener: fallDetected)
      
      
@@ -28,24 +29,26 @@ Both of these steps can be achieved using a single call to the <tt>registerInter
      print("A fall of the device was detected!")
      
      }
+```
 
-==Define a custom interpretation==
+Define a custom interpretation
+=============================
 
 You can define your own interpretation classes and register them using the <tt>MobileEdgeController</tt> class.
 
 To create a new interpretation class, follow these steps:
-#Create a class that extends the <tt>BaseInterpretation</tt> class.
-#Initialize your class with a name relevant to the type of interpretation (for example "High Temperature Detection").
-#Register listeners for the sensors required by your interpretation.
-#Implement the logic of the interpretation.
+1. Create a class that extends the `BaseInterpretation` class.
+2. Initialize your class with a name relevant to the type of interpretation (for example "High Temperature Detection").
+3. Register listeners for the sensors required by your interpretation.
+4. Implement the logic of the interpretation.
 
-To understand the process of defining a new custom interpretation, let's create a new interpretation <tt>HighTemperatureDetection</tt>.
+To understand the process of defining a new custom interpretation, let's create a new interpretation `HighTemperatureDetection`.
 
-'''Description of the interpretation:''' Identify a situation of high temperature (occurs when the temperature measured by the sensor exceeds 80°F).
+**Description of the interpretation:** Identify a situation of high temperature (occurs when the temperature measured by the sensor exceeds 80°F).
 
 
-''Example:'' <tt>HightTemperatureDetection</tt> class
- 
+**Example:** `HightTemperatureDetection` class
+```swift 
      //Step 1: create class that extends BaseInterpretation
      class HighTemperatureDetection : BaseInterpretation {
          init(){
@@ -66,12 +69,13 @@ To understand the process of defining a new custom interpretation, let's create 
          }
      
      }
-
+```
 
 Once you have created your custom interpretation, you can register it as described in the previous section.
 
  **Example:** Define custom <tt>HighTemperatureDetection</tt> interpretation
  
+```swift
      //create new instance of the HighTemperatureDetection class 
      //and register it with the listener function highTemperatureDetected
      
@@ -86,6 +90,6 @@ Once you have created your custom interpretation, you can register it as describ
      print("The temperature of the device exceeds 80°F")
      
      }
-
+```
 
 
