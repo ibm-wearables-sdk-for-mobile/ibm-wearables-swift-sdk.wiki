@@ -16,6 +16,8 @@ public class CustomExampleConnector : DeviceConnector{
     }
 }
 
+
+2. Override function named `getSupportedSensors` to return all the sensor types that the new device supports.
  
 ```
 
