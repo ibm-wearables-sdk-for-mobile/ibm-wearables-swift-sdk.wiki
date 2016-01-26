@@ -24,5 +24,4 @@ To start using the <tt>MobileEdgeController</tt> API, simply create an instance 
 let controller = MobileEdgeController();
 ```
 
-For more information about the API of the controller see the documentation  
-TODO: put documentation link
+For more information about the API of the controller see the following sections
