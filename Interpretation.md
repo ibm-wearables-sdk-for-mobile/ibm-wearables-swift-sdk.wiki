@@ -46,7 +46,7 @@ To understand the process of defining a new custom interpretation class, let's c
 **Description of the interpretation:** Identify a situation of high temperature (occurs when the temperature measured by the sensor exceeds 80°F).
 
 
-**Example:** `HightTemperatureDetection` class
+**Example:** Define `HightTemperatureDetection` class
 ```swift 
 
 //Step 1: create class that extends BaseInterpretation
@@ -78,21 +78,15 @@ class HighTemperatureDetection : BaseInterpretation {
 
 Once you have created your custom interpretation, you can register it as described in the previous section.
 
- **Example:** Define custom <tt>HighTemperatureDetection</tt> interpretation
+ **Example:** Using the custom <tt>HighTemperatureDetection</tt> interpretation class
  
 ```swift
-     //create new instance of the HighTemperatureDetection class 
-     //and register it with the listener function highTemperatureDetected
-     
-     controller.registerInterpretation(HighTemperatureDetection(), 
-            withListener: highTemperatureDetected)
-     
-     
-     //this function will be called once the temperature of the device exceeds 80°F
-     
-     func highTemperatureDetected(additonalInfo: AnyObject!) {
-     
+//create new instance of the 'HighTemperatureDetection' class 
+//and register it with the listener function 'highTemperatureDetected'   
+controller.registerInterpretation(HighTemperatureDetection(), withListener: highTemperatureDetected)
+  
+//this function will be called once the temperature of the device exceeds 80°F
+func highTemperatureDetected(additonalInfo: AnyObject!) {
      print("The temperature of the device exceeds 80°F")
-     
-     }
+}
 ```
