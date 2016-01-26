@@ -153,8 +153,3 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
         }
     }
 ```
-
-Define custom connector
-===========
-
-[eh: to be completed]
