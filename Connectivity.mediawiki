@@ -57,7 +57,7 @@ Sensor types are chosen through `sensors` variable of the <tt>MobileEdgeControll
 The listener data output is sent to the user-defined listener function.
 
 
-Example: Register listener for the accelerometer sensor
+''Example:'' Register listener for the accelerometer sensor
  
      //register the listener function
      
@@ -77,7 +77,7 @@ Example: Register listener for the accelerometer sensor
 Note: you can register more that one listener for each type of sensor, and write a custom function for each.
 
 
-Example: Register two different listeners for the temperature sensor
+''Example:'' Register two different listeners for the temperature sensor
  
      //register the first listener
  
@@ -98,7 +98,7 @@ Once you have registered all the listeners to the sensors you are interested in,
 The listeners and their functions will then start to receive data.
 
 
- **Example:** Connecting to the device and receiving accelerometer data
+''Example:'' Connecting to the device and receiving accelerometer data
  
      class ViewController: UIViewController, ConnectionStatusDelegate {
      
