@@ -10,8 +10,8 @@ In order to use it in your project simply import the **IBMMobileEdge.framework**
 Please follow this link for more information on adding a framework within Xcode: https://developer.apple.com/library/ios/recipes/xcode_help-structure_navigator/articles/Adding_a_Framework.html.
 
 
-MobileEdge Controller
-------------------------------
+==MobileEdge Controller==
+
 
 MobileEdgeController class exposes the main APIs for controlling the SDK operations:
  
