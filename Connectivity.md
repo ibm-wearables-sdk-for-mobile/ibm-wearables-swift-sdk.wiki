@@ -78,7 +78,7 @@ The listener data output is sent to the user-defined listener function.
          print("Y = \(data.y)")
          print("Z = \(data.z)")
      }
-```swift
+```
 
 
 Note: you can register more that one listener for each type of sensor, and write a custom function for each.
@@ -99,7 +99,7 @@ Note: you can register more that one listener for each type of sensor, and write
      
      func temperatureUpdatedAnalytics(data: TemperatureData) {
          let temperature = data.temperature  //use the temperature for analytics}
-```swift
+```
 
 Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on.
 
@@ -107,7 +107,7 @@ The listeners and their functions will then start to receive data.
 
 
 **Example:** Connecting to the device and receiving accelerometer data
- 
+```swift 
      class ViewController: UIViewController, ConnectionStatusDelegate {
      
          let controller = MobileEdgeController();
@@ -145,7 +145,7 @@ The listeners and their functions will then start to receive data.
                      //in case device is unavailable for connection }
          }
      }
-**
+```
 
 Define custom connector
 ===========
