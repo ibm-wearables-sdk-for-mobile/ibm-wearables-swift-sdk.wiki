@@ -21,9 +21,9 @@ Please follow this link for more information on adding a framework within Xcode:
 
 To start using the <tt>MobileEdgeController</tt> API, simply create an instance of it, for example:
 
-
-     let controller = MobileEdgeController();
-
+```swift
+let controller = MobileEdgeController();
+```
 
 For more information about the API of the controller see the documentation  
 TODO: put documentation link
