@@ -1,25 +1,22 @@
 
 
-==Connecting to the device==
+Connecting to the device
+-----------------------
 
 
 To connect to the device, simply create an instance of the device's class and call the connect method of the controller. For example:
-
+```swift
     let sensorTagDevice = SensorTag()
     controller.connect(sensorTag)
-
+```
 
 You can delegate the connection status to any class that confirms <tt>ConnectionStatusDelegate</tt>.
 
 	
 
-''Example:'' Connecting to a device and handling the delegation of the connection status	 
+**Example:** Connecting to a device and handling the delegation of the connection status	 
   
-```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
-```
+
 
 
 
@@ -50,24 +47,25 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
 ```
 	
 	
-==Read the sensor data==
+Read the sensor data
+===================
 
 
-<tt>MobileEdgeController</tt> allows you to read specific sensor data independent of the device type.
+`MobileEdgeController` allows you to read specific sensor data independent of the device type.
 
 To start receiving the sensor data you should follow the following steps
 
-#Connect to a device.
-#Register a listener to a specific sensor.
-#Turn the specific sensor on.
+1. Connect to a device.
+2. Register a listener to a specific sensor.
+3. Turn the specific sensor on.
 
 Sensor types are chosen through `sensors` variable of the <tt>MobileEdgeController</tt>.
 
 The listener data output is sent to the user-defined listener function.
 
 
-''Example:'' Register listener for the accelerometer sensor
- 
+**Example:** Register listener for the accelerometer sensor
+```swift 
      //register the listener function
      
      controller.sensors.accelerometer.registerListener(accelerometerDataListener)
@@ -80,14 +78,14 @@ The listener data output is sent to the user-defined listener function.
          print("Y = \(data.y)")
          print("Z = \(data.z)")
      }
-
+```swift
 
 
 Note: you can register more that one listener for each type of sensor, and write a custom function for each.
 
 
-''Example:'' Register two different listeners for the temperature sensor
- 
+**Example:** Register two different listeners for the temperature sensor
+```swift 
      //register the first listener
  
      controller.sensors.temperature.registerListener(temperatureUpdatedUI)
@@ -101,13 +99,14 @@ Note: you can register more that one listener for each type of sensor, and write
      
      func temperatureUpdatedAnalytics(data: TemperatureData) {
          let temperature = data.temperature  //use the temperature for analytics}
+```swift
 
 Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on.
 
 The listeners and their functions will then start to receive data.
 
 
-''Example:'' Connecting to the device and receiving accelerometer data
+**Example:** Connecting to the device and receiving accelerometer data
  
      class ViewController: UIViewController, ConnectionStatusDelegate {
      
@@ -146,7 +145,9 @@ The listeners and their functions will then start to receive data.
                      //in case device is unavailable for connection }
          }
      }
+**
 
-==Define custom connector==
+Define custom connector
+===========
 
 [eh: to be completed]
