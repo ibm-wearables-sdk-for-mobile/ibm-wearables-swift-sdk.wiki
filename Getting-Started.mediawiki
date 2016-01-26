@@ -13,7 +13,7 @@ Please follow this link for more information on adding a framework within Xcode:
 ==MobileEdge Controller==
 
 
-MobileEdgeController class exposes the main APIs for controlling the SDK operations:
+<tt>MobileEdgeController</tt> class exposes the main APIs for controlling the SDK operations:
 
 *Connect/disconnect to a device
 *Read sensor data
