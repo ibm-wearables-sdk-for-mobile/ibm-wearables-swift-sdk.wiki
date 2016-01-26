@@ -27,7 +27,7 @@ Example: Connecting to a device and handling the delegation of the connection st
     }
       
   func connectionStatusChanged(deviceName: String, 
-           withStatus status: ConnectionStatus) {
+                  withStatus status: ConnectionStatus) {
       
     switch status {
       case .Connected:    //handle successful connection to the device
