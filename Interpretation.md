@@ -15,7 +15,7 @@ Registration of an interpretation usually requires three steps:
 
 The registration of the interpretation class can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController`.
 
-**Example:** Registering Fall Detection Interpretation
+**Example:** Registering `FallDetection` interpretation
 ```swift 
 //create new instance of the 'FallDetection' class 
 let fallDetection = FallDetection()
