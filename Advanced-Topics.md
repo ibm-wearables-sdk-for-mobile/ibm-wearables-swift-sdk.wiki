@@ -19,7 +19,7 @@ public class CustomExampleConnector : DeviceConnector{
 } 
 ```
 
-* Override function named `getSupportedSensors` to return all the sensor types that the new device supports.
+* Override `getSupportedSensors` function to return all the sensor types that the new device supports.
 
 **Example:** return the a list of the supported devices
 ```swift
@@ -29,4 +29,16 @@ override public func getSupportedSensors() -> [SensorType]{
 ```
 
 
-* 
+* * Override `connect` function, that will allow to connect to your device
+**Example:** return the a list of the supported devices
+```swift
+override public func connect(connectionStatusDelegate:ConnectionStatusDelegate!){
+        super.connect(connectionStatusDelegate)
+        
+        //make a connection to your device, 
+        //use the connectionStatusDelegate to update about the connection status
+}
+```
+
+
+
