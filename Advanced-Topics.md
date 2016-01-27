@@ -41,4 +41,13 @@ override public func connect(connectionStatusDelegate:ConnectionStatusDelegate!)
 ```
 Note! - make sure to update about connection status using the connecitonDelegate that you have received in the connect function call.
 
+* Override `disconnect` function, that will allow to disconnect from your device
+**Example:** perform disconnection from custom device 
+```swift
+override public func disconnect(){
+        //disconnect from the device
+}
+```
+
+
 
