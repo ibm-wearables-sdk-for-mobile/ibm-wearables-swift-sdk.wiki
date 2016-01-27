@@ -1,5 +1,5 @@
 # Table of Contents
-  * **[[Introduction]]**
+  * **[[Home]]**
   * **Developer's Guide**
     * [[Getting Started]]
     * [[Connectivity]]
