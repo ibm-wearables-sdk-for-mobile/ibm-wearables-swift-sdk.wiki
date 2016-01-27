@@ -50,5 +50,18 @@ override public func disconnect(){
 }
 ```
 
+* Override `registerForEvents` function will allow you to update the system with new data from the devices sensors and response to systems operations like to turn on/off specific sensor.
 
+The function `registerForEvents` receives parameter of a type the parameter of type `SystemEvents`, using this parameter you can obtain `SensorEvents` for a specific type of sensor. Each `SensorEvents` variable
+contains three registration points to communicate with the rest of the system.
 
+1. turnOnCommand
+2. turnOffCommand
+3. dataEvent
+public let turnOnCommand = Command()
+public let turnOffCommand = Command()
+public let dataEvent = Event<BaseSensorData>()
+
+use turnOnCommand to register operation for turing the sensor on
+use turnOffCommand to register operation for turing the sensor off
+use dataEvent to update the system with new data that was received from the device
