@@ -30,7 +30,7 @@ override public func getSupportedSensors() -> [SensorType]{
 
 * Override `connect` function, that will allow to connect to your device
 
-**Example:** return the a list of the supported devices
+**Example:** perform connection to custom device 
 ```swift
 override public func connect(connectionStatusDelegate:ConnectionStatusDelegate!){
         super.connect(connectionStatusDelegate)
