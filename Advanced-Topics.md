@@ -64,7 +64,9 @@ contains three registration points to communicate with the rest of the system.
 **Example:** register the accelerometer commands and data event 
 ```swift
 override public func registerForEvents(systemEvents: SystemEvents){
-        let accelerometerDataEvents = systemEvents.getSensorEvents(.Accelerometer) //get the accelerometer sensor events
+        
+        //get the accelerometer sensor events
+        let accelerometerDataEvents = systemEvents.getSensorEvents(.Accelerometer) 
 	
         //register turn on operation
         accelerometerDataEvents.turnOnCommand.addHandler { () -> () in
