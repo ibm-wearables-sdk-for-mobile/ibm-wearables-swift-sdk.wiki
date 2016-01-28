@@ -59,9 +59,6 @@ contains three registration points to communicate with the rest of the system.
 2. turnOffCommand - use to register listener for turing the sensor off 
 3. dataEvent - use to update the system with new data that was received from the device
 
-
-* Override `disconnect` function, that will allow to disconnect from your device
-
 **Example:** register the accelerometer commands and data event 
 ```swift
 override public func registerForEvents(systemEvents: SystemEvents){
