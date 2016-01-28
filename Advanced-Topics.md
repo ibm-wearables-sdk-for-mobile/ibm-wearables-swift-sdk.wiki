@@ -84,8 +84,8 @@ Lets suppose your implementation has function callback for when accelerometer da
 
  **Example:** trigger updates about changes in accelerometer senseor 
 ```swift
-//this is private function in your custom implementation, make sure this function is called
-//every time accelerometer data of your device is changed 
+//this is private function in your custom implementation, make sure this function
+//is called every time accelerometer data of your device is changed 
 func onAccelerometerDataChanged(rawData:AnyObject){
 
      //instance will hold the accelerometer data in system format
