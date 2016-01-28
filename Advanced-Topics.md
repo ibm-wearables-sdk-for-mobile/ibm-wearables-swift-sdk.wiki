@@ -50,7 +50,7 @@ override public func disconnect(){
 }
 ```
 
-* Override `registerForEvents` function will allow you to update the system with new data from the devices sensors and response to systems operations like to turn on/off specific sensor.
+* Override `registerForEvents` function that will allow you to update the system with new data from the devices sensors and response to systems operations like to turn on/off specific sensor.
 
 The function `registerForEvents` receives parameter of a type `SystemEvents`, using this parameter you can obtain `SensorEvents` for a specific type of sensor. Each `SensorEvents` variable
 contains three registration points to communicate with the rest of the system.
@@ -77,3 +77,27 @@ override public func registerForEvents(systemEvents: SystemEvents){
         }
 }
 ```
+
+Usually you will want to save the `accelerometerDataEvents` for later use to trigger updates about new received data from the accelerometer sensor of your device
+
+Lets suppose your implementation has function callback for when accelerometer data from you device is changes (lets call it `onAccelerometerDataChanged`). This function should trigger update about the new received data using the `accelerometerDataEvents.dataEvent.trigger` function.
+
+ **Example:** trigger updates about changes in accelerometer senseor 
+```swift
+//this is private function in your custom implementation, make sure this function is called
+//every time accelerometer data of your device is changed 
+func onAccelerometerDataChanged(rawData:AnyObject){
+
+     //instance will hold the accelerometer data in system format
+     let accelerometerData = AccelerometerData()
+        
+     //convert your raw data to systems data units
+     accelerometerData.x = //get the x value from your 'rawData' parameter
+     accelerometerData.y = //get the y value from your 'rawData' parameter
+     accelerometerData.z = //get the z value from your 'rawData' parameter
+     
+     //trigger event about the change in the accelerometer data
+     accelerometerDataEvents.dataEvent.trigger(accelerometerData)
+}
+```
+
