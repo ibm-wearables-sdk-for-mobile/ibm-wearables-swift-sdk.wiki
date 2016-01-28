@@ -8,7 +8,7 @@ To connect to the device, simply create an instance of the device's class and ca
 
 **Example:** Start the connect process to the SensorTag device
 ```swift
-let sensorTagDevice = SensorTag()
+let sensorTag = SensorTag()
 controller.connect(sensorTag)
 ```
 
