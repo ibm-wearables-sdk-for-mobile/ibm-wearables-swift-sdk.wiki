@@ -100,4 +100,3 @@ func onAccelerometerDataChanged(rawData:AnyObject){
      accelerometerDataEvents.dataEvent.trigger(accelerometerData)
 }
 ```
-
