@@ -7,7 +7,7 @@ Follow those steps:
 
 
 * update the name of the new device using the `deviceName` property. 
-it is recommended to update the name of the device using the contractor of the connector.
+it is recommended to update the name of the device using the constractor of the connector.
 
 **Example:** Update the device name in the custom connector
 ```swift
