@@ -12,7 +12,7 @@ Each device connector supports a specific physical Wearable/Nearable device. For
 
  let sensorTag = SensorTag()
 
-[eh: add the list of all connectors]
+(eh: add the list of all connectors)
 ===Sensors===
 
 Each device can have several sensors. The `sensors` class defines a number of types as variables for connecting to and collecting and processing data from the different sensors. For example the `accelerometer` sensor measures acceleration. It is supported by the `SensorTag()` device and it may be supported by other devices as well.
@@ -28,6 +28,6 @@ Each interpretation algorithm processes the sensors' data using an interpretatio
 
 The `BaseInterpretation` class provides methods that help building interpretation algorithms.  The `FallDetection()` class, for example, is a subclass of the `BaseInterpretation` class.
 
-[eh: add the list of all Interpretations and what each one requires]
+(eh: add the list of all Interpretations and what each one requires)
 
-[eh: describe what BaseInterpretation does]
+(eh: describe what BaseInterpretation does)
