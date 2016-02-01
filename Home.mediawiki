@@ -13,7 +13,7 @@ Each device connector supports a specific physical Wearable/Nearable device. For
  let sensorTag = SensorTag()
 
 [eh: add the list of all connectors]
-==Sensors==
+===Sensors===
 
 Each device can have several sensors. The `sensors` class defines a number of types as variables for connecting to and collecting and processing data from the different sensors. For example the `accelerometer` sensor measures acceleration. It is supported by the `SensorTag()` device and it may be supported by other devices as well.
 
