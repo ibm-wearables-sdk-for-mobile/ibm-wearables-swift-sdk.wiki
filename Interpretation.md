@@ -1,17 +1,16 @@
+# Overview
+Data interpretation is the process that turns raw data coming from Wearable devices into insights on the user's current situation, context, activity, mood and more.
 
+After you've successfully connected with the device and managed to get the necessary data, the next step would usually be  interpreting that data.
+Data Interpretation requires the utilization of an interpretation algorithm. You can either use one of the readily available algorithms (Fall Detection and Excessive Temperature Detection) or utilize the SDK to build your own custom interpretation code.
 
-After a successful connection to the device and turning on the sensors, you can interpret the data that is received from device.
+# Interpret Raw Data using an existing algorithm
 
-To interpret the data you can register interpretation classes using the <tt>MobileEdgeController</tt> class.
-
-Registration of the Interpretation class
-===========
-Registration of an interpretation usually requires three steps:
+To interpret the data you should register interpretation classes using the <tt>MobileEdgeController</tt> class. This normally requires three steps:
 
 1. Create an instance of your interpretation class.
-2. Register a listener to the new created instance to receive notifications when interpretation occurs.
+2. Register a listener to the newly created instance to receive notifications when interpretation occurs.
 3. Register the new created interpretation class in the system using the `MobileEdgeController`.
-
 
 The registration of the interpretation class can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController`.
 
