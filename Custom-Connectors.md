@@ -1,15 +1,16 @@
-How to Create a Custom Connector
+Custom Connectors
 ===========
 
+# Overview
 Some connectors are readily available, however if you want to utilize a Wearable device that's not on the list, you may use the SDK to create your own connector.
 
+# How to Create a Custom Connector
 Each new connector must extend the base `DeviceConnector` class.
 
-Follow those steps:
-
+Please follow these steps:
 
 * update the name of the new device using the `deviceName` property. 
-it is recommended to update the name of the device using the constructor of the connector.
+It is recommended to update the name of the device using the constructor of the connector.
 
 **Example:** Update the device name in the custom connector
 ```swift
@@ -41,7 +42,7 @@ override public func connect(connectionStatusDelegate:ConnectionStatusDelegate!)
         //use the connectionStatusDelegate to update about the connection status
 }
 ```
-Note! - make sure to update about connection status using the connecitonDelegate that you have received in the connect function call.
+*Note - make sure to update about connection status using the connecitonDelegate that you have received in the connect function call.*
 
 * Override `disconnect` function, that will allow to disconnect from your device
 
