@@ -4,8 +4,9 @@
   * **Developer's Guide**
     * [[Getting Started]]
     * [[Connectivity]]
-    * [[Interpretation]]
     * [[Custom Connectors]]
+    * [[Interpretation]]
+    
   * **Recording Application**
     * [[User Guide]]
     * [[Using The Gestures]]
