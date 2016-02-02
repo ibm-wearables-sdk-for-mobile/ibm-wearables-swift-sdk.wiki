@@ -3,7 +3,7 @@ How to Create a Custom Connector
 
 Some connectors are readily available, however if you want to utilize a Wearable device that's not on the list, you may use the SDK to create your own connector.
 
-Each new connector in the system must extend the base `DeviceConnector` class.
+Each new connector must extend the base `DeviceConnector` class.
 
 Follow those steps:
 
