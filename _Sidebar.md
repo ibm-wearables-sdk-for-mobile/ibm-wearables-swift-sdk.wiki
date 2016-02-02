@@ -6,7 +6,7 @@
     * [[Connectivity]]
     * [[Custom Connectors]]
     * [[Interpretation]]
-  * **Recording Application**
+  * **Gesture Recognition**
     * [[User Guide]]
     * [[Using The Gestures]]
 
