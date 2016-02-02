@@ -8,5 +8,5 @@
     * [[Interpretation]]
   * **Gesture Recognition**
     * [[User Guide]]
-    * [[Using The Gestures]]
+    * [[Best Practices]]
 
