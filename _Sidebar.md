@@ -5,7 +5,7 @@
     * [[Getting Started]]
     * [[Connectivity]]
     * [[Interpretation]]
-    * [[Advanced Topics]]
+    * [[Custom Connectors]]
   * **Recording Application**
     * [[User Guide]]
     * [[Using The Gestures]]
