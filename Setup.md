@@ -25,8 +25,12 @@ Using Non Default Connectors
 Currently IBM Mobile Edge framework supports three types of devices
 TI SensorTag, Microsoft Band, Gemsens.
 
-The Microsoft Band and the Gemsens devices require a use of external SDK
+The Microsoft Band and the Gemsense devices require a use of external SDK
+
+# Using Microsoft Band
+1. Please follow the official documentation to download and setup your project to use the Microsoft Band SDK 
+2. Copy the Microsoft Band Connector (`MicrosfotBand.swift` file under the `Connectors` folder) to your project.
 
 
-Microsoft Band and Gemsens
+# Using Gemsense
 
