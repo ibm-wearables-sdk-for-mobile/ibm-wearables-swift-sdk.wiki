@@ -69,7 +69,8 @@ Sensor types are chosen through `sensors` variable of the <tt>MobileEdgeControll
 
 The user-defined listener function will be called every time the sensors data is changed.
 
-
+Note: Use a call to `getSupportedSensors` function to get a list of supported sensors for each device 
+ 
 **Example:** Register listener for the accelerometer sensor
 ```swift 
 
