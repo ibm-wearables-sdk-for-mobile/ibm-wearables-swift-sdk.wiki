@@ -1,4 +1,5 @@
-==Setup==
+Connecting to the device
+-----------------------
 
 The IBM MobileEdge SDK is packaged as an iOS framework written in Swift.
 
