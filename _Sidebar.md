@@ -1,6 +1,7 @@
 # Table of Contents
   * **[[Home]]**
   * **Developer's Guide**
+    * [[Environment Setup]]
     * [[Getting Started]]
     * [[Connectivity]]
     * [[Custom Connectors]]
