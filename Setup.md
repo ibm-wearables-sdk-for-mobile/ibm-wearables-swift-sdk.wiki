@@ -12,4 +12,9 @@ Please follow this link for more information on adding a framework within Xcode:
 Select your application target, under the 'Embedded Binaries' section click the '+' button
 and select the IBMMobileEdge.frameworkiOS file
 
-  
+
+Using the Demo Application
+-----------------------
+The demo application contains an end to end example of using MobileEdge, it is a good idea to run it at least once before starting to integrate the IBMMobileEdge.framework in your project.
+
+To   
