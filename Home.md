@@ -1,33 +1,37 @@
 # Pre-requisites
 Xcode 7.1 or higher
 
+# What it does
+## Device Connectivity
+#### Device Connectivity SDK
+1. Facilitates connectivity with Bluetooth Smart (also known as Bluetooth Low Energy or BLE) devices.
+2. Retrieves the raw data of the devices’ sensors.
 
-# Key Resources provided
+#### Ready-made connectors to the following devices:
+1. Texas Instruments SensorTag
+2. Microsoft Band
+3. GemSense
+4. Future: Apple Watch
 
+#### Extensibility
+1. Utilize the SDK to build a custom connector in order to connect with other BLE devices.
+2. A code sample is provided.
 
-## Device Connectors
+#### Data dictionary	
+1. Allows standardized utilization of inconsistently formatted data coming from different sensors while minimizing the burden on the developer.
 
-Each device connector supports a specific physical Wearable/Nearable device. For example, the device connector `SensorTag` class supports the Texas Instruments SensorTag device.
+## Data Interpretation
 
- `` let sensorTag = SensorTag() ``
+#### Interpretation SDK
+1. Facilitates the identification of real world phenomena from raw data.
 
-(eh: add the list of all connectors)
+#### Ready-made interpreters
+1. Fall Detection
+2. Excessive Temperature Detection
 
-## Sensors
+#### Extensibility
+1. Utilize the SDK to build a custom interpretation algorithm in order to identify different types of phenomena.
+2. A code sample is provided.
 
-Each device can have several sensors. The `sensors` class defines a number of types as variables for connecting to and collecting and processing data from the different sensors. For example the `accelerometer` sensor measures acceleration. It is supported by the `SensorTag()` device and it may be supported by other devices as well.
-
-    controller.sensors.accelerometer.registerListener(accelerometerDataListener)
-
-
-## Interpretations
-
-Each interpretation algorithm processes the sensors' data using an interpretation algorithm for identifying a specific situation. For example, the `FallDetection()` class identifies a device fall event based on analysis of motion data coming from an accelerometer sensor.
-
-    controller.registerInterpretation(FallDetection(), withListener: fallDetected)
-
-The `BaseInterpretation` class provides methods that help building interpretation algorithms.  The `FallDetection()` class, for example, is a subclass of the `BaseInterpretation` class.
-
-(eh: add the list of all Interpretations and what each one requires)
-(eh: add the abstraction layer and how it works)
-(eh: describe what BaseInterpretation does)
+## Gesture Recognition	
+1. Coming soon: Use a cloud service to analyze a recorded flow of data and generate an algorithm for identifying when the recorded gesture takes place.
