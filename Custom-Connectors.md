@@ -1,6 +1,3 @@
-Custom Connectors
-===========
-
 # Overview
 Some connectors are readily available, however if you want to utilize a Wearable device that's not on the list, you may use the SDK to create your own connector.
 
