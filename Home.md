@@ -1,6 +1,3 @@
-# Pre-requisites
-Xcode 7.1 or higher
-
 # What it does
 ## Device Connectivity
 #### Device Connectivity SDK
