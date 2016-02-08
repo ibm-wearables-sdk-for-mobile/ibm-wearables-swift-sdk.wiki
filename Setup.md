@@ -5,7 +5,7 @@ The demo application contains an end to end example of using IBM Mobile Edge, it
 To start using the app simply open the `Workspace.xcworkspace` 
 
 
-Using the IBM Mobile Edge Framework in your project
+Using the IBM Mobile Edge SDK in your project
 -----------------------
 
 The IBM MobileEdge SDK is packaged as an iOS framework written in Swift.
