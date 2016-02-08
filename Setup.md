@@ -15,7 +15,7 @@ and select the IBMMobileEdge.frameworkiOS file
 
 Using the Demo Application
 -----------------------
-The demo application contains an end to end example of using `MobileEdge`, it is a good idea to run it at least once before starting to integrate the `IBMMobileEdge.framework` in your project.
+The demo application contains an end to end example of using IBM Mobile Edge, it is a good idea to run it at least once before starting to integrate the `IBMMobileEdge.framework` in your project.
 
 To start using the app simply open the `Workspace.xcworkspace` 
 
