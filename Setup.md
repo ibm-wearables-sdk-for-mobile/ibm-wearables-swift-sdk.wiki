@@ -1,4 +1,11 @@
-Using the Framework
+Using the Demo Application
+-----------------------
+The demo application contains an end to end example of using IBM Mobile Edge, it is a good idea to run it at least once before starting to integrate the `IBMMobileEdge.framework` in your project.
+
+To start using the app simply open the `Workspace.xcworkspace` 
+
+
+Using the IBM Mobile Edge Framework in your project
 -----------------------
 
 The IBM MobileEdge SDK is packaged as an iOS framework written in Swift.
@@ -11,13 +18,6 @@ Please follow this link for more information on adding a framework within Xcode:
 2. Add the framework to the 'Embedded Binaries' section of your application target.
 Select your application target, under the 'Embedded Binaries' section click the '+' button
 and select the IBMMobileEdge.frameworkiOS file
-
-
-Using the Demo Application
------------------------
-The demo application contains an end to end example of using IBM Mobile Edge, it is a good idea to run it at least once before starting to integrate the `IBMMobileEdge.framework` in your project.
-
-To start using the app simply open the `Workspace.xcworkspace` 
 
 
 Using Non Default Connectors 
