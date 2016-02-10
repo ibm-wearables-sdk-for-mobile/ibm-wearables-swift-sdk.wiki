@@ -1,8 +1,8 @@
 Using the Demo Application
 -----------------------
-The demo application contains an end to end example of using IBM Mobile Edge, it is a good idea to run it at least once before starting to integrate the `IBMMobileEdge.framework` in your project.
+The demo application contains an end to end representative example of using IBM Mobile Edge for connecting with a device (TI Sensor Tag) and detection fall events. It is warmly recommended that you try this app and go over its source code before you start developing your app.
 
-To start using the app simply open the `Workspace.xcworkspace` 
+To access the source code simply open `Workspace.xcworkspace` in Xcode. Build an app and test it on an iPhone.
 
 
 Using the IBM Mobile Edge SDK in your project
@@ -22,10 +22,12 @@ and select the IBMMobileEdge.frameworkiOS file
 
 Using Non Default Connectors 
 -----------------------
+***(Eyal: what is default vs. non-default? and what is a custom connector? you need to start by saying what a connector is, etc.)***
+
 Currently IBM Mobile Edge framework supports three types of devices
 TI SensorTag, Microsoft Band, Gemsens.
 
-The Microsoft Band and the Gemsense devices require a use of external SDK
+Microsoft Band and Gemsense devices require usage of external SDKs.
 
 #### Using Microsoft Band
 1. Please follow the official documentation to download and setup your project to use the Microsoft Band SDK.
