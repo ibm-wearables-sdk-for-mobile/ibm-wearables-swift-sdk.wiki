@@ -4,8 +4,8 @@
     * [[Setup]]
     * [[Getting Started]]
     * [[Connectivity]]
-    * [[Custom Connectors]]
     * [[Interpretation]]
+    * _Advanced_: [[Custom Connectors]]
   * **Gesture Recognition**
     * [[User Guide]]
     * [[Best Practices]]
