@@ -53,8 +53,8 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
 ```
 	
 	
-Read the sensors data
-===================
+Reading the sensors data
+------------------------
 
 
 `MobileEdgeController` allows you to read specific sensor data independent of the device type.
