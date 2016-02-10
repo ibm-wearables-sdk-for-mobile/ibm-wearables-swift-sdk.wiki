@@ -1,6 +1,6 @@
 
 
-Using the IBM Mobile Edge SDK in your project
+Using the IBM MobileEdge SDK in your project
 -----------------------
 
 The IBM MobileEdge SDK is packaged as an iOS framework written in Swift.
