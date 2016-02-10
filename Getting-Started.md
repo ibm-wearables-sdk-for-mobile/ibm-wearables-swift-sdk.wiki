@@ -50,4 +50,6 @@ recognition of changes in the sensors data (like Heart Rate increased dramatical
 IBM Mobile Edge allows you to create and register a custom logic classes (named Interpretations) that notify you about variety of data changes of the data in the system. 
 
 
+
+
 For more information about the API of the controller see the following sections
