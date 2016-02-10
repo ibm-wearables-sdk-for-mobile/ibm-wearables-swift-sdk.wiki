@@ -32,7 +32,7 @@ Microsoft Band and Gemsense devices require usage of external SDKs.
 #### Using Microsoft Band
 1. Please follow the official documentation to download and setup your project to use the Microsoft Band SDK.
 https://developer.microsoftband.com/bandSDK 
-2. Copy the Microsoft Band Connector (`MicrosfotBand.swift` file under the `Connectors` folder) to your project.
+2. Copy the Microsoft Band Connector (`MicrosoftBand.swift` file under the `Connectors` folder) to your project.
 
 
 #### Using Gemsense
