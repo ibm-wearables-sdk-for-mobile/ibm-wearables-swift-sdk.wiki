@@ -24,10 +24,10 @@ Please note that connecting with two of the devices mentioned in this guide requ
 #### Using Microsoft Band
 1. Please follow the official documentation to download and setup your project to use the Microsoft Band SDK.
 https://developer.microsoftband.com/bandSDK 
-2. Copy the Microsoft Band Connector (`MicrosoftBand.swift` file under the `Connectors` folder) to your project.
+2. Copy the Microsoft Band Connector (`MicrosoftBand.swift` file to the `Connectors` folder) of your project.
 
 
 #### Using Gemsense
 1. Please follow the official documentation to download and setup your project to use the Gemsense SDK.
 http://developers.gemsense.cool/ 
-2. Copy the Gemsense Connector (`Gemsense.swift` file under the `Connectors` folder) to your project.
+2. Copy the Gemsense Connector (`Gemsense.swift` file to the `Connectors` folder) of your project.
