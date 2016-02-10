@@ -69,7 +69,7 @@ Sensor types are chosen through `sensors` variable of the <tt>MobileEdgeControll
 
 The user-defined listener function will be called every time the sensors data is changed.
 
-Note: Use can call to `getSupportedSensors` function to get a list of supported sensors for each device 
+*Note: Use the* `getSupportedSensors` *function to get a list of supported sensors for each device.*
  
 **Example:** Register listener for the accelerometer sensor
 ```swift 
@@ -87,7 +87,7 @@ func accelerometerDataListener(data: AccelerometerData){
 ```
 
 
-Note: you can register more that one listener for each type of sensor.
+*Note: you can register more that one listener for each type of sensor.*
 
 
 **Example:** Register two different listeners for the temperature sensor
