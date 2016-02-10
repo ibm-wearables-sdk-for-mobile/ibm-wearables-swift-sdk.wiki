@@ -34,3 +34,10 @@
 1. Coming soon: Use a cloud service to analyze a recorded flow of data and generate an algorithm for identifying when the recorded gesture takes place.
 
 ***Secure your free access to the Gesture Recognition cloud service by registering now at: http://wearables.mybluemix.net/*** 
+
+
+
+
+#The overall conceptual structure is illustrated below:#
+
+![diagram_for_content](https://cloud.githubusercontent.com/assets/16938963/12943831/8aaa450a-cfec-11e5-95da-2b5c7891a39d.png)
