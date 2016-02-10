@@ -23,3 +23,4 @@ let controller = MobileEdgeController();
 For more information about the API of the controller see the following sections
 
 
+#### Connecting to device
