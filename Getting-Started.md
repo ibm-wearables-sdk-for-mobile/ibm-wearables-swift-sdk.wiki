@@ -33,7 +33,7 @@ controller.connect(SensorTag()) //Start a connection to a Sensor Tag device
 //Or
 controller.connect(MicrosoftBand()) //Start a connection to a Microsoft Band device
 //Or 
-controller.connect(Gemsense()) //Start a connection to a Microsoft Band device
+controller.connect(Gemsense()) //Start a connection to a Gemsense device
 
 ```
  
