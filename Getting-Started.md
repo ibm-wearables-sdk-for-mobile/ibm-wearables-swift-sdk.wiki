@@ -10,9 +10,10 @@ MobileEdge Controller
 
 `MobileEdgeController` class exposes the main APIs for controlling the SDK operations:
 
-*Connect/disconnect to a device
-*Read sensors data
-*Handle the interpretation of the data
+* Connect/disconnect to a device
+* Read sensors data
+* Handle the interpretation of the data
+
 
 To start using the `MobileEdgeController` API, simply create an instance of it, for example:
 
