@@ -45,5 +45,9 @@ for all the devices.
 
 
 #### Interpretation of the data
-For more information about the API of the controller see the following sections
+Usually after your successfully connection to a device, you will want to get notification about
+recognition of changes in the sensors data (like Heart Rate increased dramatically, Temperature dropped below some point etc..)
+IBM Mobile Edge allows you to create and register a custom logic classes (named Interpretations) that notify you about variety of data changes of the data in the system. 
 
+
+For more information about the API of the controller see the following sections
