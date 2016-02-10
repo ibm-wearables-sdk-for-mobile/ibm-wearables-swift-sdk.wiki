@@ -25,8 +25,17 @@ let controller = MobileEdgeController();
 
 `MobileEdgeController` manages the connection flow to a device for you.
 The main use of the connection is handled by single function named `connect`, this function receives
-a device based class (called Connector) that is responsible to a connection to a specific device.
+a device based class (called Connector) that is responsible for a connection to a specific device.
 
+**Example:** connecting to a different types of devices 
+```swift
+controller.connect(SensorTag()) //Start a connection to a Sensor Tag device
+//Or
+controller.connect(MicrosoftBand()) //Start a connection to a Microsoft Band device
+//Or 
+controller.connect(Gemsense()) //Start a connection to a Microsoft Band device
+
+```
  
 
 
