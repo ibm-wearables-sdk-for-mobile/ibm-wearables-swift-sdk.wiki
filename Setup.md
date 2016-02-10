@@ -15,14 +15,11 @@ Select your application target, under the 'Embedded Binaries' section click the 
 and select the IBMMobileEdge.frameworkiOS file
 
 
-Using Non Default Connectors 
------------------------
-***(Eyal: what is default vs. non-default? and what is a custom connector? you need to start by saying what a connector is, etc.)***
+Using 3rd party SDKs 
+--------------------
 
-Currently IBM Mobile Edge framework supports three types of devices
-TI SensorTag, Microsoft Band, Gemsens.
+Please note that connecting with two of the devices mentioned in this guide require that you use SDKs available from other vendors, as listed below. You use these SDKs under the license and terms of their vendors.
 
-Microsoft Band and Gemsense devices require usage of external SDKs.
 
 #### Using Microsoft Band
 1. Please follow the official documentation to download and setup your project to use the Microsoft Band SDK.
