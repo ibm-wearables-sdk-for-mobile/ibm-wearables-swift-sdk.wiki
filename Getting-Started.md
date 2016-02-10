@@ -24,11 +24,12 @@ let controller = MobileEdgeController();
 #### API Overview
 
 `MobileEdgeController` manages the connection flow to a device for you.
-For each device that IBM Mobile Edge supports there is a dedicated class that  
+For each device that IBM Mobile Edge supports there is a dedicated class that
 
 
 #### Reading sensors data
-`MobileEdgeController` allows you to access the sensors data in an easy way without
+To read the sensors data from your device you should use the `sensors` field of the  
+`MobileEdgeController` is will allow you to register 
 
 
 For more information about the API of the controller see the following sections
