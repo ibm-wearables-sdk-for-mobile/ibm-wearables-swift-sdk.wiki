@@ -1,7 +1,7 @@
 
 
-Connecting to the device
------------------------
+Connecting with a device
+------------------------
 
 
 To connect to a Wearable device, simply create an instance of the device's class and call the connect method of the controller.
