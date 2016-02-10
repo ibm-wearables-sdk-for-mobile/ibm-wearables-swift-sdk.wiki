@@ -21,7 +21,7 @@ To start using the `MobileEdgeController` API, simply create an instance of it, 
 let controller = MobileEdgeController();
 ```
 
-#### Connecting to device
+#### API Overview
 `MobileEdgeController` manages the connection flow to a device for you.
 For each device that IBM Mobile Edge supports there is a dedicated class that  
 
