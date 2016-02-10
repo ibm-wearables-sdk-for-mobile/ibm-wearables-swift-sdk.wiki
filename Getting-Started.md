@@ -36,7 +36,8 @@ controller.connect(MicrosoftBand()) //Start a connection to a Microsoft Band dev
 controller.connect(Gemsense()) //Start a connection to a Gemsense device
 
 ```
- 
+
+for more information please read the [[Connectivity]] section 
 
 
 #### Reading sensors data
@@ -44,5 +45,8 @@ To read the sensors data from your device you should use the `sensors` variable 
 `MobileEdgeController` is will allow you to register notifications about data changes in a similar way 
 for all the devices.
 
+for more information please read the [[Connectivity]] section 
+
 #### Interpretation of the data
 For more information about the API of the controller see the following sections
+
