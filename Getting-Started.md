@@ -14,13 +14,16 @@ MobileEdge Controller
 *Read sensors data
 *Handle the interpretation of the data
 
-To start using the <tt>MobileEdgeController</tt> API, simply create an instance of it, for example:
+To start using the `MobileEdgeController` API, simply create an instance of it, for example:
 
 ```swift
 let controller = MobileEdgeController();
 ```
 
-For more information about the API of the controller see the following sections
-
-
 #### Connecting to device
+`MobileEdgeController` manages the connection flow to a device for you.
+The connection must be performed using the 
+
+
+
+For more information about the API of the controller see the following sections
