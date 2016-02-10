@@ -28,8 +28,9 @@ For each device that IBM Mobile Edge supports there is a dedicated class that
 
 
 #### Reading sensors data
-To read the sensors data from your device you should use the `sensors` field of the  
-`MobileEdgeController` is will allow you to register 
+To read the sensors data from your device you should use the `sensors` variable of the  
+`MobileEdgeController` is will allow you to register notifications about data changes in a similar way 
+for all the devices.
 
-
+#### Interpretate the data 
 For more information about the API of the controller see the following sections
