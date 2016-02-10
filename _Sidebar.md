@@ -5,7 +5,9 @@
     * [[Getting Started]]
     * [[Connectivity]]
     * [[Interpretation]]
-    * _Advanced_: [[Custom Connectors]]
+    * Advanced
+      * [[Custom Connectors]]
+      * [[Custom Interpretations]]
   * **Gesture Recognition**
     * [[User Guide]]
     * [[Best Practices]]
