@@ -7,7 +7,7 @@ The IBM MobileEdge SDK is packaged as an iOS framework written in Swift.
 
 In order to use it in your project you should perform the following steps:
 
-1. Import the `IBMMobileEdge.framework` to your existing Xcode project.
+1. Add the `IBMMobileEdge.framework` to your existing Xcode project.
 Please follow this link for more information on adding a framework within Xcode: https://developer.apple.com/library/ios/recipes/xcode_help-structure_navigator/articles/Adding_a_Framework.html
 
 2. Add the framework to the 'Embedded Binaries' section of your application target.
