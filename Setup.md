@@ -29,5 +29,5 @@ https://developer.microsoftband.com/bandSDK
 
 #### Using Gemsense
 1. Please follow the documentation to download and setup your project to use the Gemsense SDK:
-http://developers.gemsense.cool/ 
+http://developers.gemsense.cool/quick-start/
 2. Copy the Gemsense Connector (`Gemsense.swift` file to the `Connectors` folder) of your project.
