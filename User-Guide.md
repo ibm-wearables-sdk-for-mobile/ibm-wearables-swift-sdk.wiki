@@ -92,19 +92,17 @@ Tap 'Test' to start. You may also delete a gesture by left-swiping on it or edit
 
 Perform a gesture the way you recorded it.
 
-When a gesture is recognized it is shown together with some of its parameters:
-
-* Likelihood - indicates how certainly the algorithm thinks the gesture the algorithm suggested is really the gesture you've performed.
-* Score - an indication to the 'quality' of the gesture  performed.
-* Threshold - this parameter 'protects' you from false-positives. Even if the likelihood of the recognition is high, the score must be higher than the threshold to assure the recognition is not result of noise.
-In some cases, the algorithm may yield another candidate gesture whose likelihood is pretty close to the gesture recognized. The other gesture will be shown as well. This could happen if you've recorded 2 or more gestures that look too similar to each other. It's up to you to decide if situations where the algorithm mixes those gestures up is favorable or not, depending on you use case.
-
+When a gesture is recognized it is shown at the top of the screen together its likelihood (which indicates how certainly the algorithm thinks the gesture the algorithm suggested is really the gesture you've performed).
 A recognized gesture is shown for a few seconds.
 
 #### Advanced mode
 Click 'advanced' if you want to get more visibility and control when you fine-tune your solution.
 
-The table below shows all the other gestures the algorithm currently 'suspects'. These gestures are not recognized either because their likelihood is too low or because their score is lower than their threshold.
+The table shows all the other gestures the algorithm currently 'suspects', together with some of their parameters:
+* Score - an indication to the 'quality' of the gesture  performed.
+* Threshold - this parameter 'protects' you from false-positives. Even if the likelihood of the recognition is high, the score must be higher than the threshold to assure the recognition is not result of noise.
+
+These gestures are not recognized either because their likelihood is too low or because their score is lower than their threshold.
 
 The default threshold for each gesture is suggested by the algorithm. If you are certain you've performed a gesture and its score appears to be lower than its threshold, you may consider lowering the threshold for that gesture. Be careful as too low a threshold may lead to false-positive recognitions.
 
