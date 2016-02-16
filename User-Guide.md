@@ -1,7 +1,7 @@
 Overview
 -----------------------
 
-Achieving exciting outcomes requires that you understand a few simple principles and good practices. We strongly recommend that you read this guide thoroughly before starting. 
+****Achieving exciting outcomes requires that you understand a few simple principles and good practices. We strongly recommend that you read this guide thoroughly before starting. ****
 
 This technology allows your app to recognise different movements the user is performing and react accordingly.
 
