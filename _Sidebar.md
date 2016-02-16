@@ -8,6 +8,7 @@
     * Advanced
       * [[Custom Connectors]]
   * **Gesture Recognition**
+    * [[Before You Begin]]
     * [[User Guide]]
     * [[Best Practices]]
 
