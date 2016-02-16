@@ -11,4 +11,4 @@
     * [[Before You Begin]]
     * [[User Guide]]
     * [[Best Practices]]
-    * [[Use gestures in your app]]
+    * [[Use Gestures in Your App]]
