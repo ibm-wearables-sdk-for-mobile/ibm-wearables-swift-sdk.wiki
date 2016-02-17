@@ -35,7 +35,6 @@ At this point classification algorithm will send notification about detected ges
 
 **Example:** Register listener 
 ```swift
-
 //register the listener
 classification.registerListener(onGestureDetected)
 
@@ -55,11 +54,23 @@ let otherInfo = additonalInfo["others"] as? String
 }
 
 ```
-`MobileEdgeController` class exposes the main APIs for controlling the SDK operations:
 
-* Connect/disconnect to a device
-* Read sensors data
-* Handle the interpretation of the data
+* Set custom sensitivity values
+If you have made changes in the default sensitivity values during your testing phase, you will need to update those values also in your application.
 
+for the following example lets assume you want to set a sensitivity value of 1.54 to a gesture named "HandUp"
 
-To start using the `MobileEdgeController` API, simply create an instance of it, for example:
+**Example:** Set non-default value to a specific gesture
+```swift
+var sensitivityValues = Dictionary<String,Double>()
+        
+//set the value for "HandUp" gesture
+sensitivityValues["HandUp"] = 1.54
+
+//update the classification with custom values
+classification.setSensitivity(sensitivityValues)
+}
+
+```
+
+ 
