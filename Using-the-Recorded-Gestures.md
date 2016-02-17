@@ -29,12 +29,31 @@ classification.loadGesturesByFilePath(allGestures)
 ```
 
 
-
-
 * Register listener to get notification about detected gesture
 
+At this point classification algorithm will send notification about detected gestures, provide a listener to handle custom action once a gesture will be detected. 
 
+**Example:** Register listener 
+```swift
 
+//register the listener
+classification.registerListener(onGestureDetected)
+
+func onGestureDetected(additonalInfo: AnyObject!) {
+
+//get the detected gesture name
+let gestureName = additonalInfo["recognized"] as? String
+
+//get the detected gesture likelihood 
+let score = additonalInfo["score"] as? Int
+
+//get information about other gestures
+let otherInfo = additonalInfo["others"] as? String
+
+//make custom actions in your application ... 
+}
+
+```
 `MobileEdgeController` class exposes the main APIs for controlling the SDK operations:
 
 * Connect/disconnect to a device
