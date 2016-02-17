@@ -69,7 +69,6 @@ sensitivityValues["HandUp"] = 1.54
 
 //update the classification with custom values
 classification.setSensitivity(sensitivityValues)
-}
 
 ```
 
