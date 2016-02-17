@@ -1,0 +1,76 @@
+The recording application provides you with a url to download a .js gesture recognition algorithm file. Download the file and follow next steps to integrate it into your application.
+
+
+* Copy the .js file into your project 
+
+  You may place the file in any folder you want, just drag and drop the .js file into your project.
+
+
+* Create an instance of the `Classification` class and use your instance of `MobileEdgeController` to register it.
+
+**Example:** Register new instance of `Classification` class 
+```swift
+let classification = Classification()
+
+//use the Mobile Edge controller to register the classification
+controller.registerInterpretation(classification)
+```
+
+* Load your .js gesture recognition algorithm file to the classification algorithm:
+
+  Use the function named `loadGesturesByFilePath` to load all the gesture recognition algorithm files you want to utilize in your app.
+
+**Example:** Load the gesture files 
+```swift
+//provide a full file paths to all the relevant files
+let allGestures = ["file_path_1","file_path_2"]
+
+classification.loadGesturesByFilePath(allGestures)
+```
+
+
+* Register a listener to get notification when a gesture is detected
+
+Define a listener the will trigger a function of your choice whenever a gesture is detected. 
+
+**Example:** Register a Listener 
+```swift
+//register the listener
+classification.registerListener(onGestureDetected)
+
+//this method will be called every time some gesture is detected
+func onGestureDetected(additonalInfo: AnyObject!) {
+
+   //get the detected gesture name
+   let gestureName = additonalInfo["recognized"] as? String
+
+   //get the detected gesture likelihood 
+   let score = additonalInfo["score"] as? Int
+
+   //get information about other gestures
+   let otherInfo = additonalInfo["others"] as? String
+
+   //define your actions ... 
+}
+
+```
+
+* Set custom threshold values
+
+If you have made modified the default threshold values during your testing phase, you will need to update those values also in your application.
+
+For the following example lets say you want to set a threshold value of 1.54 to a gesture named "HandUp"
+
+**Example:** Set non-default threshold value to a specific gesture
+```swift
+var sensitivityValues = Dictionary<String,Double>()
+        
+//set the value for "HandUp" gesture
+sensitivityValues["HandUp"] = 1.54
+
+//update the classification with custom values
+classification.setSensitivity(sensitivityValues)
+
+```
+
+ 
