@@ -75,9 +75,8 @@ _Tip: Avoid moving in a forced, unnatural or artificial way. If you perform gest
 
 When you completed all the iterations, tap 'Finish Recording'. Your recording will now be sent to a web service that will analyze it and prepare a corresponding algorithm for you.
 
-If you want to use the algorithm in your application, you should download it using the link shown. Click here (link to relevant chapter) to learn make the algorithm part of in your app.
+If you want to use the algorithm in your application, you should download it using the link shown. Click here [here](https://github.com/ibm-wearables-sdk-for-mobile/ios/wiki/Using-the-Recorded-Gestures-in-your-app) to learn how to make the algorithm part of your app.
 
-(Cirill - we need to have a chapter on that, + how to set threshold when in your app)
 
 
 
