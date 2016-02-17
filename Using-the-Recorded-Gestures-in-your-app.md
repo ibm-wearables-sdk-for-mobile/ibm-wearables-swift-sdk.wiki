@@ -31,7 +31,7 @@ classification.loadGesturesByFilePath(allGestures)
 
 * Register a listener to get notification when a gesture is detected
 
-Define a listener the will trigger a function of your choice whenever a gesture is detected. 
+   Define a listener the will trigger a function of your choice whenever a gesture is detected. 
 
 **Example:** Register a Listener 
 ```swift
@@ -57,19 +57,19 @@ func onGestureDetected(additonalInfo: AnyObject!) {
 
 * Set custom threshold values
 
-If you have made modified the default threshold values during your testing phase, you will need to update those values also in your application.
+  If you have modified the default threshold values during your testing phase, you will need to update those values also in your application.
 
-For the following example lets say you want to set a threshold value of 1.54 to a gesture named "HandUp"
+   For the following example lets say you want to set a threshold value of 1.54 to a gesture named "HandUp"
 
 **Example:** Set non-default threshold value to a specific gesture
 ```swift
-var sensitivityValues = Dictionary<String,Double>()
+var thresholdValues = Dictionary<String,Double>()
         
 //set the value for "HandUp" gesture
-sensitivityValues["HandUp"] = 1.54
+thresholdValues["HandUp"] = 1.54
 
 //update the classification with custom values
-classification.setSensitivity(sensitivityValues)
+classification.setSensitivity(thresholdValues)
 
 ```
 
