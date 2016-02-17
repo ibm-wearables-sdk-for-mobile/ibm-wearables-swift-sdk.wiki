@@ -1,0 +1,8 @@
+The source code of the Gesture Recording and Testing app is included in this Github repository. Use Xcode to build the app based on the source code provided.
+
+### Connector Setup
+1. You should update the recording application project to use a connector to your device.
+2. If you want to utilize the connectors to Microsoft Band or to Gemsense, please follow the instructions detailed under '[Using 3rd party SDKs](https://github.com/ibm-wearables-sdk-for-mobile/ios/wiki/Setup)'
+
+### Activation
+The app contacts a web service to generate the gesture recognition algorithm for your recorded movements. To use it, you need to obtain your free activation code at http://wearables.mybluemix.net/
