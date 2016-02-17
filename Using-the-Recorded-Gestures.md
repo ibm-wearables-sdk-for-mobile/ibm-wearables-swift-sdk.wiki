@@ -58,7 +58,7 @@ let otherInfo = additonalInfo["others"] as? String
 * Set custom sensitivity values
 If you have made changes in the default sensitivity values during your testing phase, you will need to update those values also in your application.
 
-for the following example lets assume you want to set a sensitivity value of 1.54 to a gesture named "HandUp"
+For the following example lets assume you want to set a sensitivity value of 1.54 to a gesture named "HandUp"
 
 **Example:** Set non-default value to a specific gesture
 ```swift
