@@ -6,6 +6,13 @@ Once you received a .js gesture file url from the record application, save it to
 
 * Create instance of let `Classification` class and you the `MobileEdgeController` instance to register it in the systems
 
+**Example:** Register new instance of `Classification` class 
+```swift
+let classification = Classification()
+
+//use the Mobile Edge controller to register the classification
+controller.registerInterpretation(classification)
+```
 
 
 `MobileEdgeController` class exposes the main APIs for controlling the SDK operations:
@@ -17,6 +24,3 @@ Once you received a .js gesture file url from the record application, save it to
 
 To start using the `MobileEdgeController` API, simply create an instance of it, for example:
 
-```swift
-let controller = MobileEdgeController();
-```
