@@ -41,16 +41,16 @@ classification.registerListener(onGestureDetected)
 //this method will be called every time some gesture is detected
 func onGestureDetected(additonalInfo: AnyObject!) {
 
-//get the detected gesture name
-let gestureName = additonalInfo["recognized"] as? String
+   //get the detected gesture name
+   let gestureName = additonalInfo["recognized"] as? String
 
-//get the detected gesture likelihood 
-let score = additonalInfo["score"] as? Int
+   //get the detected gesture likelihood 
+   let score = additonalInfo["score"] as? Int
 
-//get information about other gestures
-let otherInfo = additonalInfo["others"] as? String
+   //get information about other gestures
+   let otherInfo = additonalInfo["others"] as? String
 
-//make custom actions in your application ... 
+   //make custom actions in your application ... 
 }
 
 ```
