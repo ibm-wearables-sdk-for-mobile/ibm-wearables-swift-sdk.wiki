@@ -39,6 +39,7 @@ At this point classification algorithm will send notification about detected ges
 //register the listener
 classification.registerListener(onGestureDetected)
 
+//this method will be called every time some gesture is detected
 func onGestureDetected(additonalInfo: AnyObject!) {
 
 //get the detected gesture name
