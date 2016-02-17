@@ -31,7 +31,7 @@
 2. A code sample is provided.
 
 ## Gesture Recognition	
-1. Coming soon: Use a cloud service to analyze a recorded flow of data and generate an algorithm for identifying when the recorded gesture takes place.
+1. Use a cloud service to analyze a recorded flow of data and generate an algorithm for identifying when the recorded gesture takes place.
 
 ***Secure your free access to the Gesture Recognition cloud service by registering now at: http://wearables.mybluemix.net/*** 
 
