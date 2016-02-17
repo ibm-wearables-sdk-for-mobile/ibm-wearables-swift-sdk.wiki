@@ -11,4 +11,4 @@
     * [[Getting the Recording App]]
     * [[User Guide]]
     * [[Best Practices]]
-    * [[Using the Recorded Gestures]]
+    * [[Using the Recorded Gestures in your app]]
