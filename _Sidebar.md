@@ -8,7 +8,7 @@
     * Advanced
       * [[Custom Connectors]]
   * **Gesture Recognition**
-    * [[Before You Begin]]
+    * [[Getting the Recording App]]
     * [[User Guide]]
     * [[Best Practices]]
     * [[Using the Recorded Gestures]]
