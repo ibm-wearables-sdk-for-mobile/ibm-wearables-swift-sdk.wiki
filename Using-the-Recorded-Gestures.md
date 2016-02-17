@@ -1,7 +1,9 @@
 Once you received a .js gesture file url from the record application, save it to your local disk and follow next steps to integrate it into your application.
 
 
-* Copy the .js file into your project (you can include the file in any directory you want)
+* Copy the .js file into your project 
+
+you can include the file in any directory you want, just drag and drop the .js file in your project.
 
 
 * Create instance of let `Classification` class and you the `MobileEdgeController` instance to register it in the systems
@@ -14,6 +16,24 @@ let classification = Classification()
 controller.registerInterpretation(classification)
 ```
 
+* Load your .js file into the classification algorithm
+
+Use the a function named `loadGesturesByFilePath` to load all the gestures you have.
+
+**Example:** Load the gesture files in runtime 
+```swift
+//provide a full file paths to all the gesture files
+let allGestures = ["file_path_1","file_path_2"]
+
+classification.loadGesturesByFilePath(allGestures)
+```
+
+
+
+
+* Register listener to get notification about detected gesture
+
+
 
 `MobileEdgeController` class exposes the main APIs for controlling the SDK operations:
 
@@ -23,4 +43,3 @@ controller.registerInterpretation(classification)
 
 
 To start using the `MobileEdgeController` API, simply create an instance of it, for example:
-
