@@ -8,5 +8,13 @@ To access the source code simply open `Workspace.xcworkspace` in Xcode, then nav
 By default the Recording Application doesn't include any connectors, to start using the application you should import one or more connectors into your application.
 If you want to utilize the connectors to Microsoft Band or to Gemsense, please follow the instructions detailed under '[Using 3rd party SDKs](https://github.com/ibm-wearables-sdk-for-mobile/ios/wiki/Setup)'
 
+
+Once you have added a connector to the project, you should also update the application code so that it will be available  for selection during the connection phase.
+
+A list of available connectors of the application is accessed by `applicationConnectors` array of `AppDelegate` class.
+To add your connector simple update the array with instance of your connector.
+
+ 
+
 ### Activation
 The app contacts a web service to generate the gesture recognition algorithm for your recorded movements. To use it, you need to obtain your free activation code at http://wearables.mybluemix.net/
