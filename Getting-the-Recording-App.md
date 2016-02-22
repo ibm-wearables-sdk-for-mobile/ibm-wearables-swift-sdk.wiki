@@ -1,6 +1,6 @@
 The source code of the Gesture Recording and Testing app is included in this Github repository. Use Xcode to build the app based on the source code provided.
 
-To access the source code simply open Workspace.xcworkspace in Xcode, then navigate to the RecordApp target and update the Bundle Identifier of your choice.
+To access the source code simply open `Workspace.xcworkspace` in Xcode, then navigate to the `DemoApp` target and update the `Bundle Identifier` of your choice.
 
 ### Connector Setup
 1. You should update the recording application project to use a connector to your device.
