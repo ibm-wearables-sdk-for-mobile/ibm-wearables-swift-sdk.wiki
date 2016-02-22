@@ -21,7 +21,7 @@ To add your connector simple update the array with instance of your connector.
 static var applicationConnectors:[DeviceConnector] = [MicrosoftBand(), Gemsense()]
 ```
 
-Note: you can use only single connector in the application 
+Note: you can use a single connector in the application, you usually won't need more than one.
 
 
 ### Activation
