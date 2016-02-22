@@ -15,8 +15,14 @@ A list of available connectors of the application is accessed by `applicationCon
 To add your connector simple update the array with instance of your connector.
 
 
+**Example:** Update the application to use Microsoft Band and Gemsense connectors (in `AppDelegate.swift` file)
+```swift
+//list of available connectors in the application
+static var applicationConnectors:[DeviceConnector] = [MicrosoftBand(), Gemsense()]
+```
 
- 
+Note: you can use only single connector in the application 
+
 
 ### Activation
 The app contacts a web service to generate the gesture recognition algorithm for your recorded movements. To use it, you need to obtain your free activation code at http://wearables.mybluemix.net/
