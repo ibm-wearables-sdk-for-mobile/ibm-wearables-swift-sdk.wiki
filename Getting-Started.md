@@ -5,8 +5,10 @@ The demo application (under DemoApp folder in the workspace) contains an end to 
 
 To access the source code simply open `Workspace.xcworkspace` in Xcode, then navigate to the 'DemoApp' target and update the 'Bundle Identifier' of your choice.
 
+![bundleidentifier-01](https://cloud.githubusercontent.com/assets/13234255/13212798/bc5b945a-d94c-11e5-96e0-de7bbe992c2a.png)
 
-Build an app (DemoApp scheme) and test it on an iPhone.
+
+Build an app (DemoApp scheme) and test it on an **physical** iPhone device (iPhone simulator is not supported).
 
 MobileEdge Controller
 -----------------------
