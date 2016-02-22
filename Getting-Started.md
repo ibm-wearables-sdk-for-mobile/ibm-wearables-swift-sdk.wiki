@@ -3,7 +3,7 @@ Using the Demo Application
 
 The demo application contains an end to end representative example of using IBM Mobile Edge for connecting with a device (TI Sensor Tag) and detection of fall events. It is warmly recommended that you try this app and go over its source code before you start developing your app.
 
-To access the source code simply open `Workspace.xcworkspace` in Xcode, then navigate to the 'DemoApp' target and update the 'Bundle Identifier' of your choice.
+To access the source code simply open `Workspace.xcworkspace` in Xcode, then navigate to the `DemoApp` target and update the `Bundle Identifier` of your choice.
 
 ![bundleidentifier-01](https://cloud.githubusercontent.com/assets/13234255/13212798/bc5b945a-d94c-11e5-96e0-de7bbe992c2a.png)
 
