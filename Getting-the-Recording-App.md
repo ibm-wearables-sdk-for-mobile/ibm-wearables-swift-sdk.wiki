@@ -5,7 +5,7 @@ To access the source code simply open `Workspace.xcworkspace` in Xcode, then nav
 ![bundleidentifierrecord-01](https://cloud.githubusercontent.com/assets/13234255/13213255/35c14436-d950-11e5-84cf-ab9c8f2cf2d7.png)
 
 ### Connector Setup
-By default the Record Application doesn't include any connectors, to start using the application you should import one or more connectors into your application.
+By default the Recording Application doesn't include any connectors, to start using the application you should import one or more connectors into your application.
 If you want to utilize the connectors to Microsoft Band or to Gemsense, please follow the instructions detailed under '[Using 3rd party SDKs](https://github.com/ibm-wearables-sdk-for-mobile/ios/wiki/Setup)'
 
 ### Activation
