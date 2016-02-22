@@ -2,6 +2,8 @@ The source code of the Gesture Recording and Testing app is included in this Git
 
 To access the source code simply open `Workspace.xcworkspace` in Xcode, then navigate to the `RecordApp` target and update the `Bundle Identifier` of your choice.
 
+![bundleidentifierrecord-01](https://cloud.githubusercontent.com/assets/13234255/13213255/35c14436-d950-11e5-84cf-ab9c8f2cf2d7.png)
+
 ### Connector Setup
 1. You should update the recording application project to use a connector to your device.
 2. If you want to utilize the connectors to Microsoft Band or to Gemsense, please follow the instructions detailed under '[Using 3rd party SDKs](https://github.com/ibm-wearables-sdk-for-mobile/ios/wiki/Setup)'
