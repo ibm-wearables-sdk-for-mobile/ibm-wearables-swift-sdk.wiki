@@ -14,6 +14,8 @@ Once you have added a connector to the project, you should also update the appli
 A list of available connectors of the application is accessed by `applicationConnectors` array of `AppDelegate` class.
 To add your connector simple update the array with instance of your connector.
 
+
+
  
 
 ### Activation
