@@ -6,7 +6,7 @@ Each new connector must extend the base `DeviceConnector` class.
 
 To create a custom connector follow these steps:
 
-* update the name of the new device using the `deviceName` property. 
+* Update the name of the new device using the `deviceName` property. 
 It is recommended to update the name of the device using the constructor of the connector.
 
 **Example:** Update the device name in the custom connector
@@ -19,16 +19,16 @@ public class CustomExampleConnector : DeviceConnector{
 } 
 ```
 
-* Override `getSupportedSensors` function to return all the sensor types that the new device supports.
+* Override the `getSupportedSensors` function to return all the sensor types that the new device supports.
 
-**Example:** return the a list of supported devices
+**Example:** Return the list of supported devices
 ```swift
 override public func getSupportedSensors() -> [SensorType]{
       return [.Accelerometer,.Gyroscope] //And more...
 } 
 ```
 
-* Override `connect` function, that will allow you to connect to your device
+* Override the `connect` function. This will allow you to connect to your device
 
 **Example:** Connect to a custom device 
 ```swift
@@ -39,20 +39,20 @@ override public func connect(connectionStatusDelegate:ConnectionStatusDelegate!)
         //use the connectionStatusDelegate to update about the connection status
 }
 ```
-*Note: Make sure to update the connection status using the `connectionStatusDelegate` that was returned by the connect function call.*
+*Note: Make sure to update the connection status using the `connectionStatusDelegate` that was returned by the `connect` function call.*
 
-* Override the `disconnect` function to disconnect from your device
+* Override the `disconnect` function to disconnect from your device.
 
-**Example:** perform disconnection from custom device 
+**Example:** Disconnect from a custom device 
 ```swift
 override public func disconnect(){
         //disconnect from the device
 }
 ```
 
-* Override the `registerForEvents` function to update the system with new data from the device's sensors and response to systems operations like to turn on/off specific sensor.
+* Override the `registerForEvents` function to update the system with new data from the device's sensors and any responses to the system's operations such as turning on/off a specific sensor.
 
-The function `registerForEvents` receives parameter of a type `SystemEvents`. Using this parameter you can obtain `SensorEvents` for a specific type of sensor. Each `SensorEvents` variable
+The function `registerForEvents` receives a parameter of the type `SystemEvents`. Using this parameter you can obtain `SensorEvents` for a specific type of sensor. Each `SensorEvents` variable
 contains three registration points to communicate with the rest of the system:
 
 1. `turnOnCommand` - Registers the listener for turning the sensor on 
@@ -80,9 +80,9 @@ override public func registerForEvents(systemEvents: SystemEvents){
 
 Usually you will want to save the `accelerometerDataEvents` to trigger updates about newly received data from the accelerometer sensor of your device.
 
-Let's suppose your implementation has a function callback for when the accelerometer data from your device changes (let's call it `onAccelerometerDataChanged`). This function should trigger updates about the newly received data using the `accelerometerDataEvents.dataEvent.trigger` function.
+Let's suppose your implementation has a function  callback (for example `onAccelerometerDataChanged`) for when the accelerometer data from your device changes. This function should trigger updates about the newly received data using the `accelerometerDataEvents.dataEvent.trigger` function.
 
- **Example:** Trigger updates about changes in accelerometer sensor 
+ **Example:** Trigger updates about changes in the accelerometer sensor data 
 ```swift
 //this is private function in your custom implementation, make sure this function
 //is called every time accelerometer data of your device changes 
