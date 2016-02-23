@@ -27,7 +27,7 @@ What to expect
 --------------------
 You are getting the opportunity to experience an emerging technology that is still under development.
 
-As this is not an officially released product, and as improvements are underway, your experience might still not be ideal. However, after some iterations and fine-tuning, you should manage to achieve useful outcomes.
+As this is not an officially released product, and as improvements are underway, your experience might still not be ideal. However, after some iterations and fine-tuning, you should be able to achieve useful outcomes.
 
 
 Using the application
