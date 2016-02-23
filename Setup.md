@@ -13,6 +13,7 @@ Please follow this link for more information on adding a framework within Xcode:
 2. Add the framework to the 'Embedded Binaries' section of your application target.
 Select your application target, under the 'Embedded Binaries' section. Click the '+' button
 and select the `IBMMobileEdge.frameworkiOS` file.
+![addingframework-01](https://cloud.githubusercontent.com/assets/13234255/13254709/3a2cbb4e-da4b-11e5-8fc8-850429312cca.png)
 
 
 Using 3rd party SDKs 
