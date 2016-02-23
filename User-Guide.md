@@ -40,13 +40,13 @@ You may use any device that has an available connector to our framework (current
 
 Make sure your device is up and running (some devices, such as Microsoft Band, require you to first pair them with the phone using the device manufacturer's app).
 
-To connect to a device, select it from the list and tap 'Connect'.
+To connect to a device, select it from the list and tap **Connect**.
 	
 <img src="https://cloud.githubusercontent.com/assets/16938963/13077468/a1607574-d4c1-11e5-9554-7a291212dde5.png" width="250">
 
 
-#### Recording a Gesture
-Tap the '+' button to record your gesture. Fill-in a name and tap 'Start Recording'
+#### Recording a gesture
+Tap the '+' button to record your gesture. Fill-in a name and tap **Start Recording**.
 
 <img src="https://cloud.githubusercontent.com/assets/16938963/13077471/a7d1e21c-d4c1-11e5-8a29-f3ff1f27e8a2.PNG" width="250">
 
@@ -66,26 +66,23 @@ _Tip: Be ready to tap **End** exactly when the gesture is completed. Again, bein
 
 Your gesture will now be validated to make sure it has been captured appropriately.
 
-#### Next Iteration
+#### Next iteration
 You will now be asked to perform the gesture again. Each of these repetitions is called an 'Iteration'. To assure satisfactory results, you must record at least 4 Iterations. From 5 to 10 iterations may in some cases yield even better results.  Perform subsequent iterations similarly to previous ones. 
 
 When you completed all the iterations, tap **Finish Recording**. Your recording will now be sent to a web service that will analyze it and prepare a corresponding algorithm for you.
 
 If you want to use the algorithm in your application, you should download it using the link shown. Click here [here](https://github.com/ibm-wearables-sdk-for-mobile/ios/wiki/Using-the-Recorded-Gestures-in-your-app) to learn how to make the algorithm part of your app.
 
-
-
-
 #### Testing gestures
 Test your gestures to see how they are recognized and to fine-tune some parameters.
 
 Tap **Test** to start. You may also delete a gesture by left-swiping on it or edit its threshold by tapping and holding the threshold value.
 
+Perform a gesture the way you recorded it.
+
 
 <img src="https://cloud.githubusercontent.com/assets/16938963/13077493/beef22fc-d4c1-11e5-968e-e3f441458591.PNG" width="250">
 
-
-Perform a gesture the way you recorded it.
 
 When a gesture is recognized it is shown at the top of the screen together its likelihood score (which indicates  the level of certainty in identifying the gesture).
 A recognized gesture is shown for a few seconds.
@@ -93,7 +90,7 @@ A recognized gesture is shown for a few seconds.
 #### Advanced mode
 Click **advanced** if you want to get more visibility and control when you fine-tune your solution.
 
-The table shows all the other gestures the algorithm currently 'suspects', together with some of their parameters:
+The table at the bottom of the screen shows all the other gestures the algorithm currently 'suspects', together with some of their parameters:
 * Score - an indication to the 'quality' of the gesture  performed.
 * Threshold - this parameter 'protects' you from false-positives. Even if the likelihood of the recognition is high, the score must be higher than the threshold to assure the recognition is not result of noise.
 
