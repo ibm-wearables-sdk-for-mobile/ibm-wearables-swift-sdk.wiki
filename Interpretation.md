@@ -2,7 +2,7 @@
 Data interpretation is the process that turns raw data collected from the Wearable Devices into insights about the user's current situation, context, activity, mood and more.
 
 After you've successfully connected to the device and managed to get the necessary data, the next step would usually be interpreting that data.
-Data Interpretation requires the utilization of an interpretation algorithm. You can either use one of the readily available algorithms (Fall Detection and Excessive Temperature Detection) or utilize the SDK to build your own custom interpretation code.
+Data Interpretation requires the utilization of an interpretation algorithm. You can either use one of the readily available algorithms (Fall Detection or Excessive Temperature Detection) or utilize the SDK to build your own custom interpretation code.
 
 # Interpreting raw data using an existing algorithm
 
@@ -39,7 +39,7 @@ To create a new interpretation class, follow these steps:
 3. Register listeners for the sensors required by your interpretation.
 4. Implement the logic of the interpretation.
 
-## Example: Identifying Excessive Temperature ##
+## Example: Identifying excessive temperature ##
 
 In this example, we will create a simple algorithm that identifies a situation of excessive temperature (for simplicity, let's say it occurs when the temperature measured by the sensor exceeds 80°F).
 
@@ -48,14 +48,14 @@ We will now create a new interpretation called `HighTemperatureDetection`.
 
 
 
-**Example:** Define `HightTemperatureDetection` class
+**Example:** Defining the `HighTemperatureDetection` class
 ```swift 
 
 //Step 1: create class that extends BaseInterpretation
 class HighTemperatureDetection : BaseInterpretation {
       
       init(){
-          //Step 2: init the class using a custom interpretation name
+          //Step 2: initialize the class using a custom interpretation name
           super.init(interpretationName: "High Temperature Detection")
       }
      
