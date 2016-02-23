@@ -10,7 +10,7 @@ To interpret the data you should register interpretation classes using the `Mobi
 
 1. Create an instance of your interpretation class.
 2. Register a listener to the newly created instance to receive notifications when interpretation occurs.
-3. Register the new created interpretation class in the system using the `MobileEdgeController`.
+3. Register the newly created interpretation class in the system using the `MobileEdgeController`.
 
 The registration of the interpretation class can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController`.
 
