@@ -1,9 +1,9 @@
 Using the Demo Application
 -----------------------
 
-The demo application contains an end to end representative example of using IBM Mobile Edge for connecting with a device (TI Sensor Tag) and detection of fall events. It is warmly recommended that you try this app and go over its source code before you start developing your app.
+The demo application contains an end-to-end representative example of using IBM MobileEdge for connecting to a device (TI Sensor Tag) and detection of fall events. It is strongly recommended that you try this app and go over its source code before you start developing your app.
 
-To access the source code simply open `Workspace.xcworkspace` in Xcode, then navigate to the `DemoApp` target and update the `Bundle Identifier` of your choice.
+To access the source code simply open `Workspace.xcworkspace` in Xcode, then navigate to the `DemoApp` target and update the `Bundle Identifier` as needed.
 
 ![bundleidentifier-01](https://cloud.githubusercontent.com/assets/13234255/13212798/bc5b945a-d94c-11e5-96e0-de7bbe992c2a.png)
 
@@ -16,7 +16,7 @@ MobileEdge Controller
 `MobileEdgeController` class exposes the main APIs for controlling the SDK operations:
 
 * Connect/disconnect to a device
-* Read sensors data
+* Read the sensor's data
 * Handle the interpretation of the data
 
 
@@ -44,15 +44,15 @@ controller.connect(Gemsense()) //Start a connection to a Gemsense device
 
 
 #### Reading sensors data
-To read the sensors data from your device you should use the `sensors` variable of the  
-`MobileEdgeController` is will allow you to register notifications about data changes in a similar way 
+To read the sensor's data from your device you should use the `sensors` variable of the  
+`MobileEdgeController`. It will allow you to register notifications about data changes in a similar way 
 for all the devices.
 
 
 #### Interpretation of the data
-Usually after your successfully connection to a device, you will want to get notification about
-recognition of changes in the sensors data (like Heart Rate increased dramatically, Temperature dropped below some point etc..)
-IBM Mobile Edge allows you to create and register a custom logic classes (named Interpretations) that notify you about variety of data changes of the data in the system. 
+Usually after your successful connection to a device, you want to get notifications when 
+the interpretation of the sensor's data changes (like Heart Rate increased dramatically, Temperature dropped below some point etc..)
+IBM Mobile Edge allows you to create and register a custom logic classes (named Interpretations) that notify you about variety of recognized data changes. 
 
 
-For more information about the API of the controller see the following sections
+For more information about the API of the controller see the following sections.
