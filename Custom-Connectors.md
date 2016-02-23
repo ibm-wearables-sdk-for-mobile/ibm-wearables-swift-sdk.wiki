@@ -1,5 +1,5 @@
 # Overview
-Some connectors are provided by the framework. However if you want to utilize a Wearable Device with no provided connector, you may use the SDK to create your own.
+Some connectors are provided by the framework. However if you want to utilize a Wearable Device with no provided connector, you can use the SDK to create your own.
 
 # How to create a custom connector
 Each new connector must extend the base `DeviceConnector` class.
