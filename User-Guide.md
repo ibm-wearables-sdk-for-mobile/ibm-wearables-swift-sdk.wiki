@@ -54,34 +54,32 @@ Make sure you are ready to start performing the gesture. There is  a 3 second de
 
 _Tip: you must start your movement exactly when recording begins. Otherwise, the system may consider the 'resting' period prior to the gesture as part of the gesture itself, leading to unexpected results._
 
-_TIP: A Gesture should take up to 3 seconds to complete, ideally 1 to 2 seconds._
+_TIP: A gesture should take up to 3 seconds to complete, ideally 1 to 2 seconds._
 
-A Gesture should be clear and distinctive and at the same time natural and ordinary. Avoid highly delicate movements and 'robotic', unnatural movements.
+A gesture should be clear and distinctive and at the same time natural and ordinary. Avoid highly delicate movements and 'robotic', unnatural movements.
 
-When you've completed the gesture, tap the 'End' button.
+When you've completed the gesture, tap the **End** button.
 
 <img src="https://cloud.githubusercontent.com/assets/16938963/13077475/ac4bf378-d4c1-11e5-9227-a9a81468582d.png" width="250">
 
-_Tip: Be ready with your finger close to the 'End' button and tap it 'End' exactly when the gesture is completed. Again, being late may lead to unfavorable results. Train yourself a few times or consider asking somebody tap the button for you._
+_Tip: Be ready to tap **End** exactly when the gesture is completed. Again, being late may lead to unfavorable results. Train yourself a few times or consider asking somebody tap the button for you._
 
 Your gesture will now be validated to make sure it has been captured appropriately.
 
 #### Next Iteration
 You will now be asked to perform the gesture again. Each of these repetitions is called an 'Iteration'. To assure satisfactory results, you must record at least 4 Iterations. From 5 to 10 iterations may in some cases yield even better results.  Perform subsequent iterations similarly to previous ones. 
 
-_Tip: Avoid moving in a forced, unnatural or artificial way. If you perform the gestures the way you are used to, it will be much easier for you to repeat them similarly in the next iterations. Make sure you are calm, and avoid tension as it leads to forced and 'robotic' movements._
-
-When you completed all the iterations, tap 'Finish Recording'. Your recording will now be sent to a web service that will analyze it and prepare a corresponding algorithm for you.
+When you completed all the iterations, tap **Finish Recording**. Your recording will now be sent to a web service that will analyze it and prepare a corresponding algorithm for you.
 
 If you want to use the algorithm in your application, you should download it using the link shown. Click here [here](https://github.com/ibm-wearables-sdk-for-mobile/ios/wiki/Using-the-Recorded-Gestures-in-your-app) to learn how to make the algorithm part of your app.
 
 
 
 
-#### Testing Gestures
+#### Testing gestures
 Test your gestures to see how they are recognized and to fine-tune some parameters.
 
-Tap 'Test' to start. You may also delete a gesture by left-swiping on it or edit its threshold by tapping and holding the threshold value.
+Tap **Test** to start. You may also delete a gesture by left-swiping on it or edit its threshold by tapping and holding the threshold value.
 
 
 <img src="https://cloud.githubusercontent.com/assets/16938963/13077493/beef22fc-d4c1-11e5-968e-e3f441458591.PNG" width="250">
@@ -93,7 +91,7 @@ When a gesture is recognized it is shown at the top of the screen together its l
 A recognized gesture is shown for a few seconds.
 
 #### Advanced mode
-Click 'advanced' if you want to get more visibility and control when you fine-tune your solution.
+Click **advanced** if you want to get more visibility and control when you fine-tune your solution.
 
 The table shows all the other gestures the algorithm currently 'suspects', together with some of their parameters:
 * Score - an indication to the 'quality' of the gesture  performed.
@@ -103,4 +101,4 @@ These gestures are not recognized either because their likelihood score is too l
 
 The default threshold for each gesture is suggested by the algorithm. If you are certain you've performed a gesture and its score appears to be lower than its threshold, you may consider lowering the threshold for that gesture. Be careful as too low a threshold may lead to false-positive recognitions.
 
-_Tip: If you are at rest and a gesture is shown with a significant score, it might be because, while recording, you either hesitated before starting the movement or waited after you finished and before you tapped the 'End' button. Consider deleting the gesture and recording it again._
+_Tip: If you are at rest and a gesture is shown with a significant score, it might be because, while recording, you either hesitated before starting the movement or waited after you finished and before you tapped the **End** button. Consider deleting the gesture and recording it again._
