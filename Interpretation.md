@@ -1,12 +1,12 @@
 # Overview
-Data interpretation is the process that turns raw data coming from Wearable devices into insights on the user's current situation, context, activity, mood and more.
+Data interpretation is the process that turns raw data collected from the Wearable Devices into insights about the user's current situation, context, activity, mood and more.
 
-After you've successfully connected with the device and managed to get the necessary data, the next step would usually be  interpreting that data.
+After you've successfully connected to the device and managed to get the necessary data, the next step would usually be interpreting that data.
 Data Interpretation requires the utilization of an interpretation algorithm. You can either use one of the readily available algorithms (Fall Detection and Excessive Temperature Detection) or utilize the SDK to build your own custom interpretation code.
 
-# Interpreting Raw Data using an existing algorithm
+# Interpreting raw data using an existing algorithm
 
-To interpret the data you should register interpretation classes using the <tt>MobileEdgeController</tt> class. This normally requires three steps:
+To interpret the data you should register interpretation classes using the `MobileEdgeController` class. This normally requires three steps:
 
 1. Create an instance of your interpretation class.
 2. Register a listener to the newly created instance to receive notifications when interpretation occurs.
@@ -14,7 +14,7 @@ To interpret the data you should register interpretation classes using the <tt>M
 
 The registration of the interpretation class can be achieved using a single call to the `registerInterpretation` method of the `MobileEdgeController`.
 
-**Example:** Registering `FallDetection` interpretation
+**Example:** Registering a `FallDetection` interpretation
 ```swift 
 //create new instance of the 'FallDetection' class 
 let fallDetection = FallDetection()
@@ -30,7 +30,7 @@ func fallDetected(additonalInfo: AnyObject!) {
 
 Defining a custom interpretation algorithm
 ==========================================
-You can define your own interpretation classes and register them using the <tt>MobileEdgeController</tt> class.
+You can define your own interpretation classes and register them using the `MobileEdgeController` class.
 
 To create a new interpretation class, follow these steps:
 
@@ -41,10 +41,10 @@ To create a new interpretation class, follow these steps:
 
 ## Example: Identifying Excessive Temperature ##
 
-In this example, we will create an simple algorithm that identifies a situation of excessive temperature (for simplicity, let's say it occurs when the temperature measured by the sensor exceeds 80°F).
+In this example, we will create a simple algorithm that identifies a situation of excessive temperature (for simplicity, let's say it occurs when the temperature measured by the sensor exceeds 80°F).
 
 
-We will now create a new interpretation named `HighTemperatureDetection`.
+We will now create a new interpretation called `HighTemperatureDetection`.
 
 
 
@@ -79,10 +79,10 @@ class HighTemperatureDetection : BaseInterpretation {
 
 Once you have created your custom interpretation, you can register it as described in the previous section.
 
- **Example:** Using the custom <tt>HighTemperatureDetection</tt> interpretation class
+ **Example:** Using the custom `HighTemperatureDetection` interpretation class
  
 ```swift
-//create new instance of the 'HighTemperatureDetection' class 
+//create a new instance of the 'HighTemperatureDetection' class 
 //and register it with the listener function 'highTemperatureDetected'   
 controller.registerInterpretation(HighTemperatureDetection(), withListener: highTemperatureDetected)
   
