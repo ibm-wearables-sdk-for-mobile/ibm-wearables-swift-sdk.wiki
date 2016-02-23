@@ -7,7 +7,7 @@
 #### Ready-made connectors to the following devices:
 1. Texas Instruments SensorTag
 2. Microsoft Band
-3. GemSense
+3. Gemsense
 4. Future: Apple Watch
 
 #### Extensibility
