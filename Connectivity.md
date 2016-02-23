@@ -1,12 +1,12 @@
 
 
-Connecting with a device
+Connecting to a device
 ------------------------
 
 
-To connect to a Wearable device, simply create an instance of the device's class and call the connect method of the controller.
+To connect to a Wearable Device, simply create an instance of the device's class and call the `connect` method of the controller.
 
-**Example:** Start the connect process to the SensorTag device
+**Example:** Start the connection process to the SensorTag device
 ```swift
 let sensorTag = SensorTag()
 controller.connect(sensorTag)
@@ -53,25 +53,25 @@ class ViewController: UIViewController, ConnectionStatusDelegate {
 ```
 	
 	
-Reading the sensors data
+Reading the sensor data
 ------------------------
 
 
 `MobileEdgeController` allows you to read specific sensor data independent of the device type.
 
-To start receiving the sensor data you should follow the following steps
+To start receiving the sensor data you should follow the following steps:
 
 1. Connect to a device.
 2. Register a listener to a specific sensor.
 3. Turn the specific sensor on.
 
-Sensor types are chosen through `sensors` variable of the <tt>MobileEdgeController</tt>.
+Sensor types are chosen through the `sensors` variable of the <tt>MobileEdgeController</tt>.
 
-The user-defined listener function will be called every time the sensors data is changed.
+The user-defined listener function will be called every time the sensor's data is changed.
 
 *Note: Use the* `getSupportedSensors` *function to get a list of supported sensors for each device.*
  
-**Example:** Register listener for the accelerometer sensor
+**Example:** Register a listener for the accelerometer sensor
 ```swift 
 
 //register the listener function using the controller
@@ -87,7 +87,7 @@ func accelerometerDataListener(data: AccelerometerData){
 ```
 
 
-*Note: you can register more that one listener for each type of sensor.*
+*Note: You can register more that one listener for each type of sensor.*
 
 
 **Example:** Register two different listeners for the temperature sensor
@@ -107,7 +107,7 @@ func temperatureUpdatedAnalytics(data: TemperatureData) {
 }
 ```
 
-Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on, then the listeners functions will then start to receive data.
+Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on. The listeners' functions will then start to receive data.
 
 
 **Example:** Connecting to the device and receiving accelerometer data
