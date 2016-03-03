@@ -23,7 +23,7 @@ MobileEdge Controller
 To start using the `MobileEdgeController` API, simply create an instance of it, for example:
 
 ```swift
-let controller = MobileEdgeController();
+let controller = MobileEdgeController()
 ```
 
 #### API Overview
