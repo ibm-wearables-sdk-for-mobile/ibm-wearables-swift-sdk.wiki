@@ -23,7 +23,8 @@ controller.registerInterpretation(classification)
 **Example:** Load the gesture by names 
 ```swift
 //provide a full file paths to all the relevant files
-let allGestures = ["gesture_file_name_1","gesture_file_name_2"] //Note: use the gesture name without the .js extension 
+//Note: use the gesture name without the .js extension 
+let allGestures = ["gesture_file_name_1","gesture_file_name_2"] 
 
 classification.loadGesturesByNames(allGestures)
 ```
