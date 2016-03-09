@@ -18,14 +18,14 @@ controller.registerInterpretation(classification)
 
 * Load your `.js` gesture recognition algorithm file to the classification algorithm:
 
-  Use the function named `loadGesturesByFilePath` to load all the gesture recognition algorithm files you want to utilize in your app.
+  Use the function named `loadGesturesByNames` to load all the gesture recognition algorithm files you want to utilize in your app.
 
-**Example:** Load the gesture files 
+**Example:** Load the gesture by names 
 ```swift
 //provide a full file paths to all the relevant files
-let allGestures = ["file_path_1","file_path_2"]
+let allGestures = ["gesture_file_name_1","gesture_file_name_2"] //Note: use the gesture name without the .js extension 
 
-classification.loadGesturesByFilePath(allGestures)
+classification.loadGesturesByNames(allGestures)
 ```
 
 
