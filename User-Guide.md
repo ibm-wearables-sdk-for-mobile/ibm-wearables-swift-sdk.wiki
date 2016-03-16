@@ -17,6 +17,9 @@ Some usage examples:
 
 Unlike other technologies that confine you to a specific set of movements, our solution is based on very flexible machine learning, allowing you to identify chosen gestures.
 
+A short overview video is available at: https://youtu.be/LMQi5syT7bU
+A more detailed how-to video is available at: https://youtu.be/rR6rM7A8ouo
+
 
 How it works
 --------------------
