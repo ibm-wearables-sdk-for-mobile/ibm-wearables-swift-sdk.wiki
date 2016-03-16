@@ -110,7 +110,13 @@ func temperatureUpdatedAnalytics(data: TemperatureData) {
 Once you have registered all the listeners to the sensors you are interested in, you can connect to the device and turn the sensors on. The listeners' functions will then start to receive data.
 
 
-**Example:** Connecting to the device and receiving accelerometer data
+**Example:** Turn the accelerometer sensor on
+```swift 
+ controller.sensors.accelerometer.on()
+```
+
+
+**Example:** Entire flow of connecting to the device and receiving accelerometer data
 ```swift 
 class ViewController: UIViewController, ConnectionStatusDelegate {     
     let controller = MobileEdgeController()
