@@ -34,6 +34,7 @@
 1. Use a cloud service to analyze a recorded flow of data and generate an algorithm for identifying when the recorded gesture takes place.
 
 A short overview video is available at: https://youtu.be/LMQi5syT7bU
+
 A more detailed how-to video is available at: https://youtu.be/rR6rM7A8ouo
 
 ***Secure your free access to the Gesture Recognition cloud service by registering now at: http://wearables.mybluemix.net/*** 
