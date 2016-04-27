@@ -4,6 +4,11 @@ To access the source code simply open `Workspace.xcworkspace` in Xcode, then nav
 
 ![bundleidentifierrecord-01](https://cloud.githubusercontent.com/assets/13234255/13213255/35c14436-d950-11e5-84cf-ab9c8f2cf2d7.png)
 
+Add the framework to the 'Embedded Binaries' section of your application target.
+Select your application target, under the 'Embedded Binaries' section. Click the '+' button
+and select the `IBMMobileEdge.frameworkiOS` file.
+
+
 ### Connector setup
 By default the Recording Application does not include any connectors. To start using the application import one or more connectors into your application.
 If you want to utilize the connectors for Microsoft Band or to Gemsense, please follow the instructions detailed here: '[Using 3rd party SDKs](https://github.com/ibm-wearables-sdk-for-mobile/ios/wiki/Setup)'.
