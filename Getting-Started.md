@@ -10,8 +10,6 @@ To access the source code simply open `Workspace.xcworkspace` in Xcode, then nav
 Add the framework to the 'Embedded Binaries' section of your application target.
 Select your application target, under the 'Embedded Binaries' section. Click the '+' button
 and select the `IBMMobileEdge.frameworkiOS` file.
-![addingframework-01](https://cloud.githubusercontent.com/assets/13234255/13254709/3a2cbb4e-da4b-11e5-8fc8-850429312cca.png)
-
 
 Build an app (`DemoApp` scheme) and test it on a **physical** iPhone device (iPhone simulator is not supported).
 
