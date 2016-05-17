@@ -8,7 +8,7 @@
 1. Texas Instruments SensorTag
 2. Microsoft Band
 3. Gemsense
-4. iOS (gets sensors data from the device itself)
+4. iOS (gets sensors data directly from the phone)
 5. Future: Apple Watch
 
 #### Extensibility
