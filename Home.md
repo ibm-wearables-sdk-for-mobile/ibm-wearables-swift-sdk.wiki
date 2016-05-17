@@ -8,7 +8,8 @@
 1. Texas Instruments SensorTag
 2. Microsoft Band
 3. Gemsense
-4. Future: Apple Watch
+4. iOS (gets sensors data from the device itself)
+5. Future: Apple Watch
 
 #### Extensibility
 1. Utilize the SDK to build a custom connector in order to connect with other BLE devices.
