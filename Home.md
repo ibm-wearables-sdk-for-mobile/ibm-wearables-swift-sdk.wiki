@@ -11,6 +11,8 @@
 4. iOS (get data from the sensors of the phone)
 5. Future: Apple Watch
 
+Note: The SensorTag and iOS Connectors are build in the framework, the Microsoft and the Gemsense Connector are connectors that using third-party SDK's.
+
 #### Extensibility
 1. Utilize the SDK to build a custom connector in order to connect with other BLE devices.
 2. A code sample is provided.
